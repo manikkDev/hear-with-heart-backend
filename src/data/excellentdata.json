@@ -1,0 +1,344 @@
+{
+  "cannot_hear": [
+    {
+      "main_task_id": 1,
+      "main_task_name": "Monday: Advanced Visual Coding & Logic",
+      "subtasks": [
+        {"subtask_id": "1.1", "what_to_do": "Design a binary visual code using two symbols (★ and ■). Assign each to 0 and 1.", "how_they_help": "Write a 8-bit binary message (e.g., 01001000 = 'H'). Decode using ASCII table."},
+        {"subtask_id": "1.2", "what_to_do": "Create a 10-step algorithm to make a peanut butter sandwich using only symbols.", "how_they_help": "Give to sibling. They follow exactly. Debug if wrong. Rewrite."},
+        {"subtask_id": "1.3", "what_to_do": "Write a conditional statement using colored cards: if red → jump, if blue → spin, if green → freeze.", "how_they_help": "Random sequence of 20 cards. Perform actions. Record reaction time."},
+        {"subtask_id": "1.4", "what_to_do": "Build a 'paper computer' with input (arrow cards), process (rule: add 2), output (number).", "how_they_help": "Input 1 → output 3. Input 5 → output 7. Find hidden rule. Create your own rule."},
+        {"subtask_id": "1.5", "what_to_do": "Design a visual cipher (shift cipher: ▲=A, ▲▲=B, ▲▲▲=C). Encode a 5-letter word.", "how_they_help": "Give to friend. They decode. Swap roles."},
+        {"subtask_id": "1.6", "what_to_do": "Create a flowchart for 'How to decide what to wear' (if raining → jacket, if sunny → cap).", "how_they_help": "Include 4 conditions. Display on wall."},
+        {"subtask_id": "1.7", "what_to_do": "Write a recursive visual pattern: start with ■, then ■▲, then ■▲■, then ■▲■■▲. Find rule.", "how_they_help": "Extend to 10 steps. Write formula."},
+        {"subtask_id": "1.8", "what_to_do": "Program a human 'robot' using only 6 commands (↑, ↓, ←, →, ● (pick), × (drop)).", "how_they_help": "Move an object from A to B. Write shortest instruction set."},
+        {"subtask_id": "1.9", "what_to_do": "Design a error-detection code: add parity bit (even number of ★s). Send 5 messages.", "how_they_help": "Friend checks parity. Fix if error. Discuss reliability."},
+        {"subtask_id": "1.10", "what_to_do": "Invent a new programming language using 5 visual symbols. Write a 10-line program.", "how_they_help": "Teach to family member. Run program. Debug together."}
+      ]
+    },
+    {
+      "main_task_id": 2,
+      "main_task_name": "Tuesday: Advanced Physics – Light, Optics & Shadows",
+      "subtasks": [
+        {"subtask_id": "2.1", "what_to_do": "Measure shadow length every hour for 8 hours. Graph length vs time.", "how_they_help": "Calculate rate of change. Predict shadow length at 5 PM. Verify."},
+        {"subtask_id": "2.2", "what_to_do": "Build a pinhole camera (cardboard box, wax paper, small hole).", "how_they_help": "Project an inverted image of a candle or lamp. Draw observation."},
+        {"subtask_id": "2.3", "what_to_do": "Use two mirrors to create a periscope. See around a corner.", "how_they_help": "Draw light ray diagram. Calculate angle of incidence and reflection."},
+        {"subtask_id": "2.4", "what_to_do": "Shine light through water, oil, and glass. Measure refraction angle.", "how_they_help": "Use protractor. Compare bending in each medium. Write conclusion."},
+        {"subtask_id": "2.5", "what_to_do": "Create a color wheel (red, yellow, blue). Spin fast. Observe white.", "how_they_help": "Explain color addition. Write 3 examples from real life."},
+        {"subtask_id": "2.6", "what_to_do": "Use a convex lens (magnifying glass) to focus sunlight on paper.", "how_they_help": "Measure focal length. Calculate magnification. Never leave unattended."},
+        {"subtask_id": "2.7", "what_to_do": "Build a simple spectrometer (CD or DVD piece, cardboard tube).", "how_they_help": "Look at light bulb. Draw spectrum. Compare to sunlight."},
+        {"subtask_id": "2.8", "what_to_do": "Place a coin in a cup. Move back until coin hidden. Add water. Coin reappears.", "how_they_help": "Explain refraction. Calculate refractive index of water."},
+        {"subtask_id": "2.9", "what_to_do": "Create a shadow theater play (5 minutes, 3 characters, plot).", "how_they_help": "Perform for family. Record on phone. Critique your own work."},
+        {"subtask_id": "2.10", "what_to_do": "Research one optical illusion. Recreate it with paper and light.", "how_they_help": "Write 1-page explanation of why it works. Share with class."}
+      ]
+    },
+    {
+      "main_task_id": 3,
+      "main_task_name": "Wednesday: Engineering & Simple Machines – Advanced",
+      "subtasks": [
+        {"subtask_id": "3.1", "what_to_do": "Build a compound lever (two spoons and a fulcrum) to lift a heavy book.", "how_they_help": "Calculate mechanical advantage (load/effort). Compare to single lever."},
+        {"subtask_id": "3.2", "what_to_do": "Design a pulley system to lift a 1 kg weight using only string and broomsticks.", "how_they_help": "Use 2 fixed and 2 movable pulleys. Calculate ideal mechanical advantage."},
+        {"subtask_id": "3.3", "what_to_do": "Build a wheel and axle with a pencil and cardboard circles. Lift a small weight.", "how_they_help": "Vary wheel size. Measure effort needed. Graph relationship."},
+        {"subtask_id": "3.4", "what_to_do": "Create an inclined plane with variable slope (use books and plank).", "how_they_help": "Roll a marble up. Measure force with rubber band stretch. Find optimal angle."},
+        {"subtask_id": "3.5", "what_to_do": "Build a screw from a pencil and tape (spiral ramp).", "how_they_help": "Lift a small object. Compare to lifting directly. Write advantage."},
+        {"subtask_id": "3.6", "what_to_do": "Design a wedge to split a soft object (clay or foam).", "how_they_help": "Vary wedge angle. Measure force. Find most efficient angle."},
+        {"subtask_id": "3.7", "what_to_do": "Build a gear system with cardboard teeth (two gears meshing).", "how_they_help": "Count teeth. Calculate gear ratio. Change direction of rotation."},
+        {"subtask_id": "3.8", "what_to_do": "Create a Rube Goldberg machine with 5 steps (e.g., marble rolls → hits domino → pulls lever).", "how_they_help": "Draw diagram. Build. Test. Troubleshoot failures."},
+        {"subtask_id": "3.9", "what_to_do": "Calculate work done (force × distance) for 3 different machines you built.", "how_they_help": "Use spring scale if available. Compare efficiency."},
+        {"subtask_id": "3.10", "what_to_do": "Write a 2-page report on 'Simple machines in a bicycle'. Include drawings.", "how_they_help": "Identify lever, wheel, screw, pulley, inclined plane, wedge. Present."}
+      ]
+    },
+    {
+      "main_task_id": 4,
+      "main_task_name": "Thursday: Data Science, Statistics & Measurement",
+      "subtasks": [
+        {"subtask_id": "4.1", "what_to_do": "Measure the height of every family member. Calculate mean, median, mode, range.", "how_they_help": "Draw a box plot. Write interpretation."},
+        {"subtask_id": "4.2", "what_to_do": "Count how many of each color in a bag of mixed candies or buttons.", "how_they_help": "Create a pie chart and bar graph. Calculate percentages."},
+        {"subtask_id": "4.3", "what_to_do": "Measure water temperature every hour for 8 hours (cooling from hot).", "how_they_help": "Graph temperature vs time. Find cooling rate. Fit an exponential curve."},
+        {"subtask_id": "4.4", "what_to_do": "Flip a coin 100 times. Record heads/tails.", "how_they_help": "Calculate experimental probability. Compare to theoretical (0.5). Chi-square test."},
+        {"subtask_id": "4.5", "what_to_do": "Measure your pulse rate before and after exercise (jumping jacks 1 min).", "how_they_help": "Record every minute for 10 minutes. Graph recovery time."},
+        {"subtask_id": "4.6", "what_to_do": "Measure the time it takes to read 5 different pages from a book. Calculate reading speed (words/min).", "how_they_help": "Average 3 trials. Compare with family members."},
+        {"subtask_id": "4.7", "what_to_do": "Weigh 5 different fruits using a homemade balance (hanger + cups).", "how_they_help": "Calibrate with coins of known weight. Record in grams."},
+        {"subtask_id": "4.8", "what_to_do": "Measure the volume of an irregular object (stone) using water displacement.", "how_they_help": "Use measuring cup. Calculate density (mass/volume)."},
+        {"subtask_id": "4.9", "what_to_do": "Design a survey (5 questions) about favorite foods. Ask 10 people.", "how_they_help": "Create a data table. Draw a bar chart. Write findings."},
+        {"subtask_id": "4.10", "what_to_do": "Write a 1-page report on 'How statistics can be misleading'. Give 3 examples.", "how_they_help": "Include biased samples, small sample size, and misleading graphs."}
+      ]
+    },
+    {
+      "main_task_id": 5,
+      "main_task_name": "Friday: Advanced Storytelling, Scripting & Film",
+      "subtasks": [
+        {"subtask_id": "5.1", "what_to_do": "Write a 3-act silent film script (5 minutes). Include 3 characters, conflict, resolution.", "how_they_help": "Use only visual actions and facial expressions. No text."},
+        {"subtask_id": "5.2", "what_to_do": "Create a storyboard with 20 panels. Include camera angles (wide, close-up, over shoulder).", "how_they_help": "Label each panel with action and emotion."},
+        {"subtask_id": "5.3", "what_to_do": "Act out and record your silent film using a phone (or ask family to act).", "how_they_help": "Edit with free app (CapCut, InShot). Add background music (instrumental only)."},
+        {"subtask_id": "5.4", "what_to_do": "Analyze a 2-minute silent scene from Charlie Chaplin or Mr. Bean. Write 10 observations.", "how_they_help": "Focus on body language, pacing, and facial expressions."},
+        {"subtask_id": "5.5", "what_to_do": "Write a 500-word short story based on a single image (choose from internet or magazine).", "how_they_help": "Include exposition, rising action, climax, falling action, resolution."},
+        {"subtask_id": "5.6", "what_to_do": "Create a 'mood board' for a story (emotions, colors, locations, props).", "how_they_help": "Use collage from old magazines. Present to family."},
+        {"subtask_id": "5.7", "what_to_do": "Rewrite the ending of a famous fairy tale. Make it unexpected but logical.", "how_they_help": "Draw 6 panels of new ending. Share with sibling."},
+        {"subtask_id": "5.8", "what_to_do": "Perform a 2-minute monologue without words (only gestures and expressions).", "how_they_help": "Record. Watch yourself. Write self-critique (3 strengths, 3 improvements)."},
+        {"subtask_id": "5.9", "what_to_do": "Write a 1-page analysis of a silent movie's theme. Use evidence from scenes.", "how_they_help": "Include director's possible intent. Cite timestamps."},
+        {"subtask_id": "5.10", "what_to_do": "Create a 'making of' documentary (2 min) about your silent film.", "how_they_help": "Show storyboard, rehearsals, bloopers. Explain your creative choices."}
+      ]
+    },
+    {
+      "main_task_id": 6,
+      "main_task_name": "Saturday: Advanced Geometry, Fractals & Symmetry",
+      "subtasks": [
+        {"subtask_id": "6.1", "what_to_do": "Draw a Sierpinski triangle (fractal) up to 4 iterations.", "how_they_help": "Calculate area at each iteration. Find pattern."},
+        {"subtask_id": "6.2", "what_to_do": "Create a Koch snowflake starting from an equilateral triangle. Do 3 iterations.", "how_they_help": "Measure perimeter after each step. Explain infinite perimeter."},
+        {"subtask_id": "6.3", "what_to_do": "Build a 3D symmetric structure using 50 toothpicks and clay.", "how_they_help": "Identify all planes of symmetry. Take photos from 3 angles."},
+        {"subtask_id": "6.4", "what_to_do": "Draw a tessellation (tiling pattern) using a single shape. Fill a full page.", "how_they_help": "Color with 3 colors so no same colors touch."},
+        {"subtask_id": "6.5", "what_to_do": "Create a 'golden rectangle' (ratio 1.618). Measure and verify.", "how_they_help": "Find 5 examples of golden ratio in nature or art. Write list."},
+        {"subtask_id": "6.6", "what_to_do": "Design a 3D paper polyhedron (icosahedron or dodecahedron).", "how_they_help": "Calculate number of faces, edges, vertices. Verify Euler's formula (V - E + F = 2)."},
+        {"subtask_id": "6.7", "what_to_do": "Use a compass and straightedge to construct a regular pentagon.", "how_they_help": "Write step-by-step instructions. Measure interior angles."},
+        {"subtask_id": "6.8", "what_to_do": "Draw a hyperbolic pattern using circles (Apollonian gasket). Do 4 levels.", "how_they_help": "Color each level differently. Explain infinite nesting."},
+        {"subtask_id": "6.9", "what_to_do": "Create a kaleidoscope pattern using 3 mirrors at 60° angles.", "how_they_help": "Draw what you see. Calculate number of reflections."},
+        {"subtask_id": "6.10", "what_to_do": "Write a 1-page essay on 'Symmetry in Islamic art or Escher's work'.", "how_they_help": "Include 3 images. Analyze mathematical principles."}
+      ]
+    },
+    {
+      "main_task_id": 7,
+      "main_task_name": "Sunday: Sound Physics – Visualization & Wave Mechanics",
+      "subtasks": [
+        {"subtask_id": "7.1", "what_to_do": "Create a Chladni plate (stretch plastic over bowl, sprinkle sand). Tap with spoon.", "how_they_help": "Observe patterns at different tap points. Photograph. Explain nodes and antinodes."},
+        {"subtask_id": "7.2", "what_to_do": "Build a string telephone with 20 meters of string. Test with different tensions.", "how_they_help": "Measure clarity (1-10). Graph tension vs clarity."},
+        {"subtask_id": "7.3", "what_to_do": "Fill 8 bottles with different water levels. Tune to a musical scale (do re mi...).", "how_they_help": "Play a simple song. Calculate frequency based on water height."},
+        {"subtask_id": "7.4", "what_to_do": "Stretch a rubber band across a box. Pluck and measure vibration frequency (count vibrations/sec).", "how_they_help": "Vary tension by adding weights. Graph frequency vs tension."},
+        {"subtask_id": "7.5", "what_to_do": "Use a slinky (or coiled spring) to demonstrate longitudinal waves. Push and pull.", "how_they_help": "Draw compression and rarefaction. Measure wavelength."},
+        {"subtask_id": "7.6", "what_to_do": "Place a speaker (or phone) near a balloon with rice. Observe patterns at different volumes.", "how_they_help": "Draw rice patterns at low, medium, high volume. Explain amplitude."},
+        {"subtask_id": "7.7", "what_to_do": "Build a simple oscilloscope using a laser pointer and a vibrating mirror (tape to speaker).", "how_they_help": "Project onto wall. Draw wave pattern for different sounds."},
+        {"subtask_id": "7.8", "what_to_do": "Measure speed of sound by clapping and echo (against far wall). Measure time with stopwatch.", "how_they_help": "Calculate distance/time. Compare to known value (343 m/s)."},
+        {"subtask_id": "7.9", "what_to_do": "Research how deaf scientists study sound (e.g., using visual oscilloscopes, tactile feedback).", "how_they_help": "Write 1-page summary. Include 3 tools or methods."},
+        {"subtask_id": "7.10", "what_to_do": "Design a 'visual sound' artwork: represent a song using only colors, lines, and shapes.", "how_they_help": "Explain your choices (e.g., loud=big circle, high pitch=thin line). Display."}
+      ]
+    }
+  ],
+  "cannot_speak": [
+    {
+      "main_task_id": 1,
+      "main_task_name": "Monday: Advanced Written & Symbolic Logic",
+      "subtasks": [
+        {"subtask_id": "1.1", "what_to_do": "Create a formal logic argument with premises and conclusion (e.g., All humans are mortal. Socrates is human. Therefore...).", "how_they_help": "Write in symbols (∀, ∃, →, ∧, ∨, ¬). Test with truth table."},
+        {"subtask_id": "1.2", "what_to_do": "Design a 10-question quiz on a subject you know well. Write questions and answers.", "how_they_help": "Give to sibling. Grade their answers. Write feedback."},
+        {"subtask_id": "1.3", "what_to_do": "Write a 500-word persuasive essay on a debate topic (e.g., homework should be banned).", "how_they_help": "Include 3 arguments and counterarguments. Conclude strongly."},
+        {"subtask_id": "1.4", "what_to_do": "Translate a 1-page story into 20 emojis or symbols. Friend decodes.", "how_they_help": "Compare accuracy. Discuss ambiguity in symbols."},
+        {"subtask_id": "1.5", "what_to_do": "Write a formal letter to a local leader about an issue (littering, streetlights).", "how_they_help": "Use proper format (date, address, subject, salutation, body, closing)."},
+        {"subtask_id": "1.6", "what_to_do": "Create a 'decision tree' for troubleshooting a common problem (e.g., why won't my phone charge?).", "how_they_help": "Include 5 yes/no questions. Lead to 5 possible solutions."},
+        {"subtask_id": "1.7", "what_to_do": "Write a 2-page research proposal on a science topic (e.g., growing plants without soil).", "how_they_help": "Include hypothesis, materials, procedure, expected results."},
+        {"subtask_id": "1.8", "what_to_do": "Design a new board game. Write rules (500 words). Include win condition.", "how_they_help": "Play with family. Revise rules based on feedback."},
+        {"subtask_id": "1.9", "what_to_do": "Write a critical review of a movie or book (500 words).", "how_they_help": "Include plot summary, strengths, weaknesses, rating (1-5)."},
+        {"subtask_id": "1.10", "what_to_do": "Create a glossary of 20 advanced vocabulary words related to your favorite subject.", "how_they_help": "Write definition, sentence, and synonym for each. Quiz yourself tomorrow."}
+      ]
+    },
+    {
+      "main_task_id": 2,
+      "main_task_name": "Tuesday: Advanced Mathematics (Non-Verbal)",
+      "subtasks": [
+        {"subtask_id": "2.1", "what_to_do": "Solve 5 linear equations (e.g., 2x + 3 = 11). Show steps with only numbers and symbols.", "how_they_help": "Check by substitution. Write verification."},
+        {"subtask_id": "2.2", "what_to_do": "Graph 3 linear functions (y = 2x, y = -x + 3, y = 4). Label intercepts.", "how_they_help": "Find intersection points. Calculate slope."},
+        {"subtask_id": "2.3", "what_to_do": "Calculate area and perimeter of 5 irregular shapes (draw on graph paper).", "how_they_help": "Use approximation (count squares). Compare to formula where possible."},
+        {"subtask_id": "2.4", "what_to_do": "Solve a system of two equations using substitution and elimination.", "how_they_help": "Example: x + y = 10, x - y = 2 → x=6, y=4. Verify."},
+        {"subtask_id": "2.5", "what_to_do": "Calculate the volume of 3 household objects (box, can, ball). Use formulas.", "how_they_help": "Measure dimensions with ruler. Compare to water displacement."},
+        {"subtask_id": "2.6", "what_to_do": "Create a Pythagorean theorem proof using paper squares (a² + b² = c²).", "how_they_help": "Cut squares for 3-4-5 triangle. Arrange to show equality."},
+        {"subtask_id": "2.7", "what_to_do": "Calculate simple and compound interest on a loan of ₹1000 at 5% for 3 years.", "how_they_help": "Show formulas. Compare total paid."},
+        {"subtask_id": "2.8", "what_to_do": "Draw a 30-60-90 triangle and a 45-45-90 triangle. Calculate side ratios.", "how_they_help": "Use trigonometric ratios (sin, cos, tan). Label angles."},
+        {"subtask_id": "2.9", "what_to_do": "Solve 5 word problems involving percentages (discount, tax, tip).", "how_they_help": "Write equation for each. Show all steps."},
+        {"subtask_id": "2.10", "what_to_do": "Create a math puzzle that requires 5 steps to solve. Exchange with a friend.", "how_they_help": "Solve each other's puzzle. Discuss difficulty."}
+      ]
+    },
+    {
+      "main_task_id": 3,
+      "main_task_name": "Wednesday: Independent Science Research (No Speech)",
+      "subtasks": [
+        {"subtask_id": "3.1", "what_to_do": "Choose a science question (e.g., Do plants grow faster with music?). Write hypothesis.", "how_they_help": "Formulate null hypothesis and alternative hypothesis."},
+        {"subtask_id": "3.2", "what_to_do": "Design a controlled experiment. Identify independent, dependent, and controlled variables.", "how_they_help": "List materials. Write step-by-step procedure."},
+        {"subtask_id": "3.3", "what_to_do": "Run the experiment for 5 days. Take daily measurements and photos.", "how_they_help": "Record data in a table. Note any anomalies."},
+        {"subtask_id": "3.4", "what_to_do": "Graph your results (line or bar graph). Calculate averages.", "how_they_help": "Add error bars if you have multiple trials."},
+        {"subtask_id": "3.5", "what_to_do": "Write a 2-page lab report: abstract, intro, method, results, discussion, conclusion.", "how_they_help": "Include limitations and suggestions for future research."},
+        {"subtask_id": "3.6", "what_to_do": "Research 3 scientific papers on the same topic. Write a literature review (1 page).", "how_they_help": "Compare findings. Note disagreements."},
+        {"subtask_id": "3.7", "what_to_do": "Create a scientific poster (A3 paper) summarizing your experiment.", "how_they_help": "Use graphs, bullet points, images. Display for family."},
+        {"subtask_id": "3.8", "what_to_do": "Write a 1-page critique of your own experiment. Suggest 3 improvements.", "how_they_help": "Be honest about errors or biases."},
+        {"subtask_id": "3.9", "what_to_do": "Design a follow-up experiment based on your results. Write procedure.", "how_they_help": "Change one variable. Predict outcome."},
+        {"subtask_id": "3.10", "what_to_do": "Write a 300-word abstract suitable for a science fair. Include keywords.", "how_they_help": "Summarize question, method, result, conclusion in 1 paragraph."}
+      ]
+    },
+    {
+      "main_task_id": 4,
+      "main_task_name": "Thursday: Technical Writing & Instructions",
+      "subtasks": [
+        {"subtask_id": "4.1", "what_to_do": "Write a 10-step user manual for a household appliance (fan, rice cooker).", "how_they_help": "Include warnings, diagrams, troubleshooting."},
+        {"subtask_id": "4.2", "what_to_do": "Create a 5-minute video tutorial (silent) on how to solve a Rubik's cube. Use text overlays.", "how_they_help": "Edit with free software. Add captions."},
+        {"subtask_id": "4.3", "what_to_do": "Write a recipe for a complex dish (e.g., biryani) with exact measurements and timings.", "how_they_help": "Include nutritional information and serving size."},
+        {"subtask_id": "4.4", "what_to_do": "Design an instruction sheet for assembling a piece of flat-pack furniture from scratch.", "how_they_help": "Use only diagrams and arrows. No words."},
+        {"subtask_id": "4.5", "what_to_do": "Write a guide on 'How to study for an exam' (500 words).", "how_they_help": "Include spaced repetition, active recall, and pomodoro technique."},
+        {"subtask_id": "4.6", "what_to_do": "Create a troubleshooting flowchart for a common tech problem (WiFi not working).", "how_they_help": "Include 10 decision points. Test on family member."},
+        {"subtask_id": "4.7", "what_to_do": "Write a safety manual for a chemistry lab at home (5 rules with explanations).", "how_they_help": "Include first aid for spills, burns, and eye exposure."},
+        {"subtask_id": "4.8", "what_to_do": "Write a 1-page guide on 'How to give a silent presentation'.", "how_they_help": "Include tips on body language, visual aids, pacing."},
+        {"subtask_id": "4.9", "what_to_do": "Document a process you did today (e.g., laundry) in 15 steps. Time each step.", "how_they_help": "Identify bottlenecks. Suggest efficiency improvements."},
+        {"subtask_id": "4.10", "what_to_do": "Write a beginner's guide to a programming language (Python or Scratch) in 500 words.", "how_they_help": "Include 'Hello World' example and 3 basic commands."}
+      ]
+    },
+    {
+      "main_task_id": 5,
+      "main_task_name": "Friday: Non-Verbal Film Criticism & Analysis",
+      "subtasks": [
+        {"subtask_id": "5.1", "what_to_do": "Watch a 10-minute silent film (e.g., Chaplin, Keaton). Write a 500-word analysis.", "how_they_help": "Focus on cinematography, acting, pacing, and storytelling without dialogue."},
+        {"subtask_id": "5.2", "what_to_do": "Compare two silent film scenes from different eras (1920s vs 2010s).", "how_they_help": "Create a comparison table (10 criteria). Write conclusion."},
+        {"subtask_id": "5.3", "what_to_do": "Analyze the use of color in a modern movie without dialogue (e.g., first 10 min of Wall-E).", "how_they_help": "Write 1 page on how color conveys emotion."},
+        {"subtask_id": "5.4", "what_to_do": "Write a director's commentary for a 5-minute silent scene you created.", "how_they_help": "Explain why you chose each gesture, prop, and camera angle."},
+        {"subtask_id": "5.5", "what_to_do": "Critique a peer's silent film (real or hypothetical). Write 3 strengths and 3 improvements.", "how_they_help": "Use constructive, specific language. Avoid vague praise."},
+        {"subtask_id": "5.6", "what_to_do": "Research the history of silent cinema. Write a 1-page timeline (1880-1930).", "how_they_help": "Include key inventors, actors, and technological advances."},
+        {"subtask_id": "5.7", "what_to_do": "Write a 300-word review of a modern movie that has very little dialogue (e.g., The Revenant).", "how_they_help": "Rate 1-5 stars. Justify rating."},
+        {"subtask_id": "5.8", "what_to_do": "Create a storyboard for a silent film adaptation of a famous poem.", "how_they_help": "Include 12 panels. Add notes on lighting and emotion."},
+        {"subtask_id": "5.9", "what_to_do": "Write an essay on 'How facial expressions replace dialogue in silent films'.", "how_they_help": "Use 3 specific examples. Cite timestamps."},
+        {"subtask_id": "5.10", "what_to_do": "Interview a family member about their favorite silent movie (or ask them to watch one). Write Q&A.", "how_they_help": "Ask 5 questions. Record their answers verbatim."}
+      ]
+    },
+    {
+      "main_task_id": 6,
+      "main_task_name": "Saturday: Advanced Geometry, Topology & Paper Engineering",
+      "subtasks": [
+        {"subtask_id": "6.1", "what_to_do": "Build a Möbius strip. Cut along the center line. Predict result. Test.", "how_they_help": "Write a 1-page explanation of non-orientable surfaces."},
+        {"subtask_id": "6.2", "what_to_do": "Create a pop-up card with 3 different mechanisms (V-fold, parallel fold, box fold).", "how_they_help": "Draw engineering diagrams for each mechanism."},
+        {"subtask_id": "6.3", "what_to_do": "Construct a 3D model of a hyperbolic paraboloid (Pringle shape) using paper strips.", "how_they_help": "Photograph from 4 angles. Write about curvature."},
+        {"subtask_id": "6.4", "what_to_do": "Design a 3D paper lantern with at least 10 faces. Calculate surface area.", "how_they_help": "Assemble. Test with a small LED light."},
+        {"subtask_id": "6.5", "what_to_do": "Create a kirigami (cut and fold) structure that expands from flat to 3D.", "how_they_help": "Measure expansion ratio (size expanded / size flat)."},
+        {"subtask_id": "6.6", "what_to_do": "Build a geodesic dome using rolled newspaper and tape. 20 struts.", "how_they_help": "Measure strength by adding weights. Calculate load capacity."},
+        {"subtask_id": "6.7", "what_to_do": "Draw a 4D hypercube (tesseract) projection on 2D paper. Label vertices.", "how_they_help": "Write a paragraph explaining which lines represent the 4th dimension."},
+        {"subtask_id": "6.8", "what_to_do": "Create an origami modular unit (sonobe). Make 12 units. Assemble into a cube.", "how_they_help": "No glue or tape. Write instructions for one unit."},
+        {"subtask_id": "6.9", "what_to_do": "Design a paper structure that can hold a 1 kg weight for 10 seconds. Use only 1 sheet A4.", "how_they_help": "Test and redesign 3 times. Document each iteration."},
+        {"subtask_id": "6.10", "what_to_do": "Write a 2-page essay on 'The mathematics of paper folding (origami axioms)'.", "how_they_help": "Include Huzita–Hatori axioms. Give examples."}
+      ]
+    },
+    {
+      "main_task_id": 7,
+      "main_task_name": "Sunday: Advanced Vibration & Wave Mechanics (Visual/Tactile)",
+      "subtasks": [
+        {"subtask_id": "7.1", "what_to_do": "Build a wave machine using 20 straws taped to a long strip of tape. Create a pulse.", "how_they_help": "Measure wave speed (distance/time). Reflect wave at fixed vs free end."},
+        {"subtask_id": "7.2", "what_to_do": "Create standing waves on a rope or long spring. Measure wavelength.", "how_they_help": "Calculate frequency if you know wave speed. Vary tension."},
+        {"subtask_id": "7.3", "what_to_do": "Use a tuning fork (or phone app) to vibrate a ping pong ball on a string.", "how_they_help": "Measure amplitude of swing. Graph amplitude vs distance."},
+        {"subtask_id": "7.4", "what_to_do": "Build a resonance box (empty tissue box). Stretch rubber bands across.", "how_they_help": "Pluck at different points. Identify fundamental and harmonics."},
+        {"subtask_id": "7.5", "what_to_do": "Demonstrate constructive and destructive interference with two slinkies (or two ropes).", "how_they_help": "Photograph or draw waves adding and canceling."},
+        {"subtask_id": "7.6", "what_to_do": "Build a seismograph (pen on paper, shake table). Record vibrations from jumping.", "how_they_help": "Analyze amplitude vs distance. Graph."},
+        {"subtask_id": "7.7", "what_to_do": "Use a laser pointer and a vibrating mirror to project Lissajous figures on wall.", "how_they_help": "Change frequency ratio. Draw patterns at 1:1, 2:1, 3:2."},
+        {"subtask_id": "7.8", "what_to_do": "Measure the resonant frequency of a glass by rubbing wet finger on rim.", "how_they_help": "Add water. Observe frequency decrease. Calculate using formula."},
+        {"subtask_id": "7.9", "what_to_do": "Research how deaf scientists 'hear' earthquakes (seismographs, tactile arrays).", "how_they_help": "Write 1-page report. Include 2 case studies."},
+        {"subtask_id": "7.10", "what_to_do": "Design a tactile sound device that converts audio frequency into vibration patterns.", "how_they_help": "Draw schematic. Build prototype (e.g., phone on balloon). Test with 3 songs."}
+      ]
+    }
+  ],
+  "both": [
+    {
+      "main_task_id": 1,
+      "main_task_name": "Monday: Advanced Visual Programming & Logic (No Sound/Speech)",
+      "subtasks": [
+        {"subtask_id": "1.1", "what_to_do": "Design a visual programming language using 10 symbols (→, ↑, ↓, ←, ⬤, ✖, ▢, △, ◇, ☆).", "how_they_help": "Write a 20-line program to draw a square on graph paper. Execute."},
+        {"subtask_id": "1.2", "what_to_do": "Create a state machine (traffic light: red→green→yellow→red). Draw states and transitions.", "how_they_help": "Simulate with colored cards. Test for 20 cycles."},
+        {"subtask_id": "1.3", "what_to_do": "Write a recursive algorithm for drawing a fractal tree using only symbols.", "how_they_help": "Draw 5 iterations on paper. Measure branch lengths."},
+        {"subtask_id": "1.4", "what_to_do": "Design a visual sort algorithm (bubble sort) using numbered cards.", "how_they_help": "Sort 10 random cards. Count number of swaps. Calculate efficiency."},
+        {"subtask_id": "1.5", "what_to_do": "Create a finite automaton that recognizes a pattern (e.g., 101). Draw state diagram.", "how_they_help": "Test with 10 binary strings. Accept/reject. Verify."},
+        {"subtask_id": "1.6", "what_to_do": "Write a visual proof for the Pythagorean theorem using cut-out squares.", "how_they_help": "Arrange to show a² + b² = c². Photograph. Write explanation."},
+        {"subtask_id": "1.7", "what_to_do": "Design a 4-bit binary adder using only visual logic gates (AND, OR, NOT).", "how_they_help": "Test with 5 additions (e.g., 0101 + 0011 = 1000)."},
+        {"subtask_id": "1.8", "what_to_do": "Create a Turing machine simulation on paper (tape, read/write head, rules).", "how_they_help": "Simulate adding two binary numbers. Record tape after each step."},
+        {"subtask_id": "1.9", "what_to_do": "Write a 1-page visual essay on 'The limits of computation' (Halting problem).", "how_they_help": "Use diagrams. Explain why some problems are unsolvable."},
+        {"subtask_id": "1.10", "what_to_do": "Invent a new visual encryption algorithm. Encrypt a 20-character message.", "how_they_help": "Give to friend. They must decrypt without key. Discuss security."}
+      ]
+    },
+    {
+      "main_task_id": 2,
+      "main_task_name": "Tuesday: Advanced Optics & Electromagnetism (Visual/Tactile)",
+      "subtasks": [
+        {"subtask_id": "2.1", "what_to_do": "Build a simple electromagnet (nail, wire, battery). Pick up paperclips.", "how_they_help": "Vary number of coils. Graph coils vs paperclips picked."},
+        {"subtask_id": "2.2", "what_to_do": "Construct a galvanometer (compass near wire with current). Detect direction.", "how_they_help": "Reverse battery. Observe compass deflection change."},
+        {"subtask_id": "2.3", "what_to_do": "Build a spectroscope from a CD/DVD. Analyze light from different sources (bulb, candle, sun).", "how_they_help": "Draw spectra. Identify continuous vs line spectra."},
+        {"subtask_id": "2.4", "what_to_do": "Create a simple motor (battery, magnet, wire coil). Make it spin.", "how_they_help": "Troubleshoot if not spinning. Draw magnetic field lines."},
+        {"subtask_id": "2.5", "what_to_do": "Build a pinhole camera and measure image size vs object distance.", "how_they_help": "Calculate magnification. Verify with similar triangles."},
+        {"subtask_id": "2.6", "what_to_do": "Construct a lens from a water drop or ice. Magnify small text.", "how_they_help": "Measure focal length. Compare to glass lens."},
+        {"subtask_id": "2.7", "what_to_do": "Demonstrate Lenz's law with a falling magnet through a copper tube (or aluminum foil tube).", "how_they_help": "Time fall with and without tube. Explain eddy currents."},
+        {"subtask_id": "2.8", "what_to_do": "Build a simple generator (spin magnet inside coil). Light an LED.", "how_they_help": "Measure voltage with homemade galvanometer. Graph speed vs voltage."},
+        {"subtask_id": "2.9", "what_to_do": "Research Faraday's law. Write a 1-page summary with diagrams.", "how_they_help": "Include 3 real-world applications (generators, transformers, induction cooktops)."},
+        {"subtask_id": "2.10", "what_to_do": "Design a visual/tactile telegraph (two switches, two bulbs, battery). Send a 10-word message.", "how_they_help": "Create code (long flash = dot, short = dash). Friend decodes."}
+      ]
+    },
+    {
+      "main_task_id": 3,
+      "main_task_name": "Wednesday: Independent STEM Research Project (No Sound/Speech)",
+      "subtasks": [
+        {"subtask_id": "3.1", "what_to_do": "Choose a real-world problem (e.g., water waste, plastic pollution). Write problem statement.", "how_they_help": "Research existing solutions. Cite 3 sources."},
+        {"subtask_id": "3.2", "what_to_do": "Design a low-cost prototype to solve the problem. Draw detailed schematic.", "how_they_help": "List materials (must be cheap or recycled). Estimate cost."},
+        {"subtask_id": "3.3", "what_to_do": "Build a working prototype (scale model if needed).", "how_they_help": "Test functionality. Document failures and fixes."},
+        {"subtask_id": "3.4", "what_to_do": "Design an experiment to measure your prototype's effectiveness. Run 5 trials.", "how_they_help": "Collect quantitative data (time, amount saved, force, etc.)."},
+        {"subtask_id": "3.5", "what_to_do": "Analyze data. Calculate average, standard deviation, percent improvement.", "how_they_help": "Create bar graph comparing to baseline."},
+        {"subtask_id": "3.6", "what_to_do": "Write a 3-page research paper: intro, methods, results, discussion, conclusion, references.", "how_they_help": "Use proper citation format (MLA or APA)."},
+        {"subtask_id": "3.7", "what_to_do": "Create a visual presentation (10 slides) with no text, only images and graphs.", "how_they_help": "Present to family. Use pointing to explain."},
+        {"subtask_id": "3.8", "what_to_do": "Write a 500-word abstract for a science fair. Include keywords.", "how_they_help": "Summarize problem, solution, results, impact."},
+        {"subtask_id": "3.9", "what_to_do": "Create a project poster (A2 size). Include photos, graphs, bullet points.", "how_they_help": "Display in your room. Invite family for a gallery walk."},
+        {"subtask_id": "3.10", "what_to_do": "Write a self-reflection (1 page): what worked, what failed, what you learned.", "how_they_help": "Set 3 goals for your next project."}
+      ]
+    },
+    {
+      "main_task_id": 4,
+      "main_task_name": "Thursday: Advanced Non-Verbal Communication Systems",
+      "subtasks": [
+        {"subtask_id": "4.1", "what_to_do": "Design a tactile alphabet (vibrations or taps on hand). Assign patterns to 26 letters.", "how_they_help": "Send a 10-word sentence to a friend blindfolded. Measure accuracy."},
+        {"subtask_id": "4.2", "what_to_do": "Create a flag semaphore system (two flags, 26 positions). Learn to send 5 words.", "how_they_help": "Stand far apart. Send message. Record time."},
+        {"subtask_id": "4.3", "what_to_do": "Invent a visual language using 50 icons. Write a 10-sentence story.", "how_they_help": "Teach 10 icons to a family member. They decode your story."},
+        {"subtask_id": "4.4", "what_to_do": "Build a simple communication device using two buzzers (or LEDs) and two buttons.", "how_they_help": "Send 5 messages (e.g., 1 buzz = yes, 2 = no). Friend responds."},
+        {"subtask_id": "4.5", "what_to_do": "Research the history of sign language. Write a 2-page timeline.", "how_they_help": "Include key figures (Abbé de l'Épée, Thomas Gallaudet)."},
+        {"subtask_id": "4.6", "what_to_do": "Design a tactile map of your house with raised lines and textures.", "how_they_help": "Blindfold yourself. Navigate from bedroom to kitchen using only touch."},
+        {"subtask_id": "4.7", "what_to_do": "Create a silent alarm system (light flash) for door opening. Use a switch and LED.", "how_they_help": "Install on bedroom door. Test 5 times."},
+        {"subtask_id": "4.8", "what_to_do": "Write a 1-page guide on 'How to communicate without hearing or speech'.", "how_they_help": "Include tips on lip reading, gestures, writing, and technology."},
+        {"subtask_id": "4.9", "what_to_do": "Design a visual chat app concept (paper prototype). Sketch 5 screens.", "how_they_help": "Explain how users would send images, emojis, and drawings."},
+        {"subtask_id": "4.10", "what_to_do": "Build a 'yes/no' communication box (two buttons, two LEDs). Use it to answer 20 questions.", "how_they_help": "Friend asks. You respond. Record accuracy."}
+      ]
+    },
+    {
+      "main_task_id": 5,
+      "main_task_name": "Friday: Advanced Visual Storytelling & Graphic Novel",
+      "subtasks": [
+        {"subtask_id": "5.1", "what_to_do": "Write a 20-page graphic novel script (no words, only panel descriptions).", "how_they_help": "Include 3 characters, conflict, climax, resolution."},
+        {"subtask_id": "5.2", "what_to_do": "Create a storyboard for 10 key scenes. Include camera angles and transitions.", "how_they_help": "Use thumbnails (small sketches). Number panels."},
+        {"subtask_id": "5.3", "what_to_do": "Draw 5 finished pages (pencils, then ink). Use varied panel layouts.", "how_they_help": "Include close-ups, wide shots, and silhouettes."},
+        {"subtask_id": "5.4", "what_to_do": "Add shading and textures using cross-hatching or stippling.", "how_they_help": "Use only black pen. No color."},
+        {"subtask_id": "5.5", "what_to_do": "Create a cover page with title (visual only) and author name.", "how_they_help": "Make it eye-catching. Use bold contrast."},
+        {"subtask_id": "5.6", "what_to_do": "Write a 1-page artist's statement: explain your visual choices.", "how_they_help": "Discuss panel flow, character design, and emotional impact."},
+        {"subtask_id": "5.7", "what_to_do": "Photocopy or scan your 5 pages. Share with 3 friends for feedback.", "how_they_help": "Ask specific questions: 'Was the action clear?' 'Which panel is strongest?'"},
+        {"subtask_id": "5.8", "what_to_do": "Revise 2 pages based on feedback. Compare before and after.", "how_they_help": "Write a short reflection on what you changed and why."},
+        {"subtask_id": "5.9", "what_to_do": "Research a famous wordless graphic novel (e.g., 'The Arrival' by Shaun Tan). Write a review.", "how_they_help": "Focus on how the artist conveys emotion without text."},
+        {"subtask_id": "5.10", "what_to_do": "Bind your 5 pages into a mini-comic (folded paper, stapled). Display.", "how_they_help": "Give a copy to your school library or family member."}
+      ]
+    },
+    {
+      "main_task_id": 6,
+      "main_task_name": "Saturday: Advanced 3D Geometry & Kinematics (No Sound/Speech)",
+      "subtasks": [
+        {"subtask_id": "6.1", "what_to_do": "Build a 3D model of a DNA double helix using wire or coat hangers.", "how_they_help": "Measure pitch (height per full turn). Calculate helix angle."},
+        {"subtask_id": "6.2", "what_to_do": "Construct a working 4-bar linkage (cardboard, paper fasteners). Simulate a windshield wiper.", "how_they_help": "Measure range of motion. Graph input vs output angle."},
+        {"subtask_id": "6.3", "what_to_do": "Create a 3D projection of a rotating cube using a string and cardboard.", "how_they_help": "Animate by rotating slowly. Photograph 8 positions."},
+        {"subtask_id": "6.4", "what_to_do": "Build a pantograph (copying device) from cardboard. Enlarge a small drawing 2x.", "how_they_help": "Measure scaling error. Adjust pivot points."},
+        {"subtask_id": "6.5", "what_to_do": "Construct a 3D model of a parabolic reflector (cardboard, foil). Focus light on a point.", "how_they_help": "Measure temperature increase at focus (if thermometer available)."},
+        {"subtask_id": "6.6", "what_to_do": "Design a collapsible structure (scissor lift) using cardboard strips. Lift a small weight.", "how_they_help": "Measure lift height vs force applied. Graph."},
+        {"subtask_id": "6.7", "what_to_do": "Build a 3D model of a hyperbolic paraboloid using string art (nails and thread).", "how_they_help": "Photograph from 4 angles. Write about negative Gaussian curvature."},
+        {"subtask_id": "6.8", "what_to_do": "Create a 3D printed (or paper) model of a Klein bottle (non-orientable surface).", "how_they_help": "Explain why it has no inside/outside. Draw cross-section."},
+        {"subtask_id": "6.9", "what_to_do": "Build a mechanical clock escapement using LEGO or cardboard.", "how_they_help": "Make a pendulum swing. Count ticks per minute."},
+        {"subtask_id": "6.10", "what_to_do": "Write a 2-page essay on 'The geometry of origami in space exploration'.", "how_they_help": "Include James Webb telescope and solar panels. Cite sources."}
+      ]
+    },
+    {
+      "main_task_id": 7,
+      "main_task_name": "Sunday: Advanced Wave Physics & Tactile Acoustics",
+      "subtasks": [
+        {"subtask_id": "7.1", "what_to_do": "Build a Rubens tube (speaker, pipe, gas? Use safe alternative: balloon and laser).", "how_they_help": "Alternative: stretch balloon over speaker. Place mirror on top. Shine laser. Observe patterns."},
+        {"subtask_id": "7.2", "what_to_do": "Create a standing wave in a rope. Measure wavelength and frequency.", "how_they_help": "Calculate wave speed. Vary tension by adding weights."},
+        {"subtask_id": "7.3", "what_to_do": "Build a resonance tube (PVC pipe or cardboard tube). Find resonant frequencies by sliding a piston.", "how_they_help": "Measure length for first 3 harmonics. Calculate speed of sound."},
+        {"subtask_id": "7.4", "what_to_do": "Design a tactile stethoscope (funnel, tube, balloon). Listen to heartbeat by touch.", "how_they_help": "Feel vibration. Count beats per minute. Compare to manual pulse."},
+        {"subtask_id": "7.5", "what_to_do": "Build a cymatics device (speaker, plastic sheet, water or sand). Observe patterns.", "how_they_help": "Photograph patterns at 3 frequencies. Explain."},
+        {"subtask_id": "7.6", "what_to_do": "Create a wave interference pattern in a water tank (two dippers).", "how_they_help": "Photograph constructive and destructive interference. Measure wavelength."},
+        {"subtask_id": "7.7", "what_to_do": "Build a simple seismometer (weight on spring, pen on paper). Detect footsteps.", "how_they_help": "Graph amplitude vs distance from source."},
+        {"subtask_id": "7.8", "what_to_do": "Research how deaf-blind people experience music (e.g., Evelyn Glennie). Write 1 page.", "how_they_help": "Include tactile methods (balloons, wooden floors, body vibration)."},
+        {"subtask_id": "7.9", "what_to_do": "Design a tactile musical instrument (e.g., vibrating strings on a box with different textures).", "how_they_help": "Build prototype. Friend 'plays' by touch. Record feedback."},
+        {"subtask_id": "7.10", "what_to_do": "Write a 2-page research paper on 'The physics of cochlear implants'.", "how_they_help": "Explain how sound is converted to electrical signals. Include diagrams."}
+      ]
+    }
+  ]
+} 
