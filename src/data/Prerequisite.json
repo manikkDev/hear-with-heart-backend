@@ -5,7 +5,7 @@
       "questions": [
         {
           "id": 1,
-          "question": "How well can the student use gestures to communicate?",
+          "question": "How well can the child use gestures to communicate?",
           "options": [
             { "text": "Cannot use gestures", "score": 1 },
             { "text": "Uses basic gestures", "score": 2 },
@@ -14,7 +14,7 @@
         },
         {
           "id": 2,
-          "question": "How well does the student use facial expressions?",
+          "question": "How well does the child use facial expressions?",
           "options": [
             { "text": "Rarely expressive", "score": 1 },
             { "text": "Sometimes expressive", "score": 2 },
@@ -23,7 +23,7 @@
         },
         {
           "id": 3,
-          "question": "How does the student communicate needs?",
+          "question": "How does the child communicate needs?",
           "options": [
             { "text": "Cannot communicate", "score": 1 },
             { "text": "Needs help", "score": 2 },
@@ -32,7 +32,7 @@
         },
         {
           "id": 4,
-          "question": "How well can the student use writing/drawing?",
+          "question": "How well can the child use writing/drawing?",
           "options": [
             { "text": "Cannot use", "score": 1 },
             { "text": "Uses partially", "score": 2 },
@@ -41,7 +41,7 @@
         },
         {
           "id": 5,
-          "question": "How well does the student use communication boards/apps?",
+          "question": "How well does the child use communication boards/apps?",
           "options": [
             { "text": "Cannot use", "score": 1 },
             { "text": "Uses with help", "score": 2 },
@@ -50,7 +50,7 @@
         },
         {
           "id": 6,
-          "question": "How well does the student understand spoken instructions?",
+          "question": "How well does the child understand spoken instructions?",
           "options": [
             { "text": "Cannot understand", "score": 1 },
             { "text": "Understands partially", "score": 2 },
@@ -59,7 +59,7 @@
         },
         {
           "id": 7,
-          "question": "How well does the student respond to questions?",
+          "question": "How well does the child respond to questions?",
           "options": [
             { "text": "No response", "score": 1 },
             { "text": "Limited response", "score": 2 },
@@ -68,7 +68,7 @@
         },
         {
           "id": 8,
-          "question": "How well can the student express emotions?",
+          "question": "How well can the child express emotions?",
           "options": [
             { "text": "Cannot express", "score": 1 },
             { "text": "Partially expresses", "score": 2 },
@@ -77,7 +77,7 @@
         },
         {
           "id": 9,
-          "question": "How well can the student initiate communication?",
+          "question": "How well can the child initiate communication?",
           "options": [
             { "text": "Never initiates", "score": 1 },
             { "text": "Sometimes initiates", "score": 2 },
@@ -86,7 +86,7 @@
         },
         {
           "id": 10,
-          "question": "How well does the student interact with peers?",
+          "question": "How well does the child interact with peers?",
           "options": [
             { "text": "Avoids interaction", "score": 1 },
             { "text": "Limited interaction", "score": 2 },
@@ -95,7 +95,7 @@
         },
         {
           "id": 11,
-          "question": "How well can the student follow conversations?",
+          "question": "How well can the child follow conversations?",
           "options": [
             { "text": "Cannot follow", "score": 1 },
             { "text": "Follows partially", "score": 2 },
@@ -104,7 +104,7 @@
         },
         {
           "id": 12,
-          "question": "How well can the student use body language?",
+          "question": "How well can the child use body language?",
           "options": [
             { "text": "Cannot use", "score": 1 },
             { "text": "Basic use", "score": 2 },
@@ -113,7 +113,7 @@
         },
         {
           "id": 13,
-          "question": "How well can the student indicate yes/no?",
+          "question": "How well can the child indicate yes/no?",
           "options": [
             { "text": "Cannot indicate", "score": 1 },
             { "text": "Sometimes indicates", "score": 2 },
@@ -122,7 +122,7 @@
         },
         {
           "id": 14,
-          "question": "How well does the student respond to visual prompts?",
+          "question": "How well does the child respond to visual prompts?",
           "options": [
             { "text": "No response", "score": 1 },
             { "text": "Partial response", "score": 2 },
@@ -131,7 +131,7 @@
         },
         {
           "id": 15,
-          "question": "How independent is the student in communication?",
+          "question": "How independent is the child in communication?",
           "options": [
             { "text": "Not independent", "score": 1 },
             { "text": "Partially independent", "score": 2 },
@@ -146,7 +146,7 @@
       "questions": [
         {
           "id": 1,
-          "question": "How well does the student understand sign language?",
+          "question": "How well does the child understand sign language?",
           "options": [
             { "text": "Cannot understand", "score": 1 },
             { "text": "Basic understanding", "score": 2 },
@@ -155,7 +155,7 @@
         },
         {
           "id": 2,
-          "question": "How well does the student lip-read?",
+          "question": "How well does the child lip-read?",
           "options": [
             { "text": "Cannot lip-read", "score": 1 },
             { "text": "Basic lip-reading", "score": 2 },
@@ -164,7 +164,7 @@
         },
         {
           "id": 3,
-          "question": "How well does the student respond to visual instructions?",
+          "question": "How well does the child respond to visual instructions?",
           "options": [
             { "text": "No response", "score": 1 },
             { "text": "Partial response", "score": 2 },
@@ -173,7 +173,7 @@
         },
         {
           "id": 4,
-          "question": "How well can the student read written instructions?",
+          "question": "How well can the child read written instructions?",
           "options": [
             { "text": "Cannot read", "score": 1 },
             { "text": "Reads partially", "score": 2 },
@@ -182,7 +182,7 @@
         },
         {
           "id": 5,
-          "question": "How well does the student use hearing aids (if any)?",
+          "question": "How well does the child use hearing aids (if any)?",
           "options": [
             { "text": "Cannot use", "score": 1 },
             { "text": "Uses sometimes", "score": 2 },
@@ -191,7 +191,7 @@
         },
         {
           "id": 6,
-          "question": "How well can the student follow classroom activities?",
+          "question": "How well can the child follow classroom activities?",
           "options": [
             { "text": "Cannot follow", "score": 1 },
             { "text": "Follows with help", "score": 2 },
@@ -200,7 +200,7 @@
         },
         {
           "id": 7,
-          "question": "How well does the student communicate using writing?",
+          "question": "How well does the child communicate using writing?",
           "options": [
             { "text": "Cannot communicate", "score": 1 },
             { "text": "Basic writing", "score": 2 },
@@ -209,7 +209,7 @@
         },
         {
           "id": 8,
-          "question": "How well does the student recognize visual signals?",
+          "question": "How well does the child recognize visual signals?",
           "options": [
             { "text": "Cannot recognize", "score": 1 },
             { "text": "Recognizes some", "score": 2 },
@@ -218,7 +218,7 @@
         },
         {
           "id": 9,
-          "question": "How well does the student maintain attention visually?",
+          "question": "How well does the child maintain attention visually?",
           "options": [
             { "text": "Very low", "score": 1 },
             { "text": "Moderate", "score": 2 },
@@ -227,7 +227,7 @@
         },
         {
           "id": 10,
-          "question": "How well does the student interact socially?",
+          "question": "How well does the child interact socially?",
           "options": [
             { "text": "Avoids", "score": 1 },
             { "text": "Limited", "score": 2 },
@@ -236,7 +236,7 @@
         },
         {
           "id": 11,
-          "question": "How well does the student understand routines?",
+          "question": "How well does the child understand routines?",
           "options": [
             { "text": "Confused", "score": 1 },
             { "text": "Partial", "score": 2 },
@@ -245,7 +245,7 @@
         },
         {
           "id": 12,
-          "question": "How well does the student respond to gestures?",
+          "question": "How well does the child respond to gestures?",
           "options": [
             { "text": "No response", "score": 1 },
             { "text": "Partial", "score": 2 },
@@ -254,7 +254,7 @@
         },
         {
           "id": 13,
-          "question": "How well does the student identify objects visually?",
+          "question": "How well does the child identify objects visually?",
           "options": [
             { "text": "Cannot identify", "score": 1 },
             { "text": "Identifies some", "score": 2 },
@@ -263,7 +263,7 @@
         },
         {
           "id": 14,
-          "question": "How well does the student follow instructions through demonstration?",
+          "question": "How well does the child follow instructions through demonstration?",
           "options": [
             { "text": "Cannot follow", "score": 1 },
             { "text": "Follows partially", "score": 2 },
@@ -272,7 +272,7 @@
         },
         {
           "id": 15,
-          "question": "How independent is the student in learning tasks?",
+          "question": "How independent is the child in learning tasks?",
           "options": [
             { "text": "Dependent", "score": 1 },
             { "text": "Partially independent", "score": 2 },
@@ -287,7 +287,7 @@
       "questions": [
         {
           "id": 1,
-          "question": "How well does the student use sign language?",
+          "question": "How well does the child use sign language?",
           "options": [
             { "text": "Cannot use", "score": 1 },
             { "text": "Basic use", "score": 2 },
@@ -296,7 +296,7 @@
         },
         {
           "id": 2,
-          "question": "How well does the student use gestures?",
+          "question": "How well does the child use gestures?",
           "options": [
             { "text": "Cannot use", "score": 1 },
             { "text": "Basic", "score": 2 },
@@ -305,7 +305,7 @@
         },
         {
           "id": 3,
-          "question": "How well does the student respond to visual cues?",
+          "question": "How well does the child respond to visual cues?",
           "options": [
             { "text": "No response", "score": 1 },
             { "text": "Partial", "score": 2 },
@@ -314,7 +314,7 @@
         },
         {
           "id": 4,
-          "question": "How well can the student communicate needs?",
+          "question": "How well can the child communicate needs?",
           "options": [
             { "text": "Cannot", "score": 1 },
             { "text": "With help", "score": 2 },
@@ -323,7 +323,7 @@
         },
         {
           "id": 5,
-          "question": "How well does the student understand routines visually?",
+          "question": "How well does the child understand routines visually?",
           "options": [
             { "text": "Confused", "score": 1 },
             { "text": "Partial", "score": 2 },
@@ -332,7 +332,7 @@
         },
         {
           "id": 6,
-          "question": "How well can the student use assistive tools?",
+          "question": "How well can the child use assistive tools?",
           "options": [
             { "text": "Cannot use", "score": 1 },
             { "text": "Uses with help", "score": 2 },
@@ -341,7 +341,7 @@
         },
         {
           "id": 7,
-          "question": "How well does the student recognize symbols/pictures?",
+          "question": "How well does the child recognize symbols/pictures?",
           "options": [
             { "text": "Cannot", "score": 1 },
             { "text": "Some", "score": 2 },
@@ -350,7 +350,7 @@
         },
         {
           "id": 8,
-          "question": "How well does the student interact socially?",
+          "question": "How well does the child interact socially?",
           "options": [
             { "text": "Avoids", "score": 1 },
             { "text": "Limited", "score": 2 },
@@ -359,7 +359,7 @@
         },
         {
           "id": 9,
-          "question": "How well does the student express emotions?",
+          "question": "How well does the child express emotions?",
           "options": [
             { "text": "Cannot", "score": 1 },
             { "text": "Partial", "score": 2 },
@@ -368,7 +368,7 @@
         },
         {
           "id": 10,
-          "question": "How well can the student follow demonstrations?",
+          "question": "How well can the child follow demonstrations?",
           "options": [
             { "text": "Cannot", "score": 1 },
             { "text": "Partial", "score": 2 },
@@ -377,7 +377,7 @@
         },
         {
           "id": 11,
-          "question": "How well does the student maintain attention?",
+          "question": "How well does the child maintain attention?",
           "options": [
             { "text": "Low", "score": 1 },
             { "text": "Moderate", "score": 2 },
@@ -386,7 +386,7 @@
         },
         {
           "id": 12,
-          "question": "How well does the student identify objects?",
+          "question": "How well does the child identify objects?",
           "options": [
             { "text": "Cannot", "score": 1 },
             { "text": "Some", "score": 2 },
@@ -395,7 +395,7 @@
         },
         {
           "id": 13,
-          "question": "How well can the student perform simple tasks?",
+          "question": "How well can the child perform simple tasks?",
           "options": [
             { "text": "Cannot", "score": 1 },
             { "text": "With help", "score": 2 },
@@ -404,7 +404,7 @@
         },
         {
           "id": 14,
-          "question": "How well does the student use body language?",
+          "question": "How well does the child use body language?",
           "options": [
             { "text": "Poor", "score": 1 },
             { "text": "Average", "score": 2 },
@@ -413,7 +413,7 @@
         },
         {
           "id": 15,
-          "question": "How independent is the student overall?",
+          "question": "How independent is the child overall?",
           "options": [
             { "text": "Dependent", "score": 1 },
             { "text": "Partially independent", "score": 2 },

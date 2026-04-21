@@ -2,343 +2,343 @@
   "cannot_hear": [
     {
       "main_task_id": 1,
-      "main_task_name": "Monday: Advanced Visual Coding & Logic",
+      "main_task_name": "Monday: Visual Pattern Coding",
       "subtasks": [
-        {"subtask_id": "1.1", "what_to_do": "Design a binary visual code using two symbols (★ and ■). Assign each to 0 and 1.", "how_they_help": "Write a 8-bit binary message (e.g., 01001000 = 'H'). Decode using ASCII table."},
-        {"subtask_id": "1.2", "what_to_do": "Create a 10-step algorithm to make a peanut butter sandwich using only symbols.", "how_they_help": "Give to sibling. They follow exactly. Debug if wrong. Rewrite."},
-        {"subtask_id": "1.3", "what_to_do": "Write a conditional statement using colored cards: if red → jump, if blue → spin, if green → freeze.", "how_they_help": "Random sequence of 20 cards. Perform actions. Record reaction time."},
-        {"subtask_id": "1.4", "what_to_do": "Build a 'paper computer' with input (arrow cards), process (rule: add 2), output (number).", "how_they_help": "Input 1 → output 3. Input 5 → output 7. Find hidden rule. Create your own rule."},
-        {"subtask_id": "1.5", "what_to_do": "Design a visual cipher (shift cipher: ▲=A, ▲▲=B, ▲▲▲=C). Encode a 5-letter word.", "how_they_help": "Give to friend. They decode. Swap roles."},
-        {"subtask_id": "1.6", "what_to_do": "Create a flowchart for 'How to decide what to wear' (if raining → jacket, if sunny → cap).", "how_they_help": "Include 4 conditions. Display on wall."},
-        {"subtask_id": "1.7", "what_to_do": "Write a recursive visual pattern: start with ■, then ■▲, then ■▲■, then ■▲■■▲. Find rule.", "how_they_help": "Extend to 10 steps. Write formula."},
-        {"subtask_id": "1.8", "what_to_do": "Program a human 'robot' using only 6 commands (↑, ↓, ←, →, ● (pick), × (drop)).", "how_they_help": "Move an object from A to B. Write shortest instruction set."},
-        {"subtask_id": "1.9", "what_to_do": "Design a error-detection code: add parity bit (even number of ★s). Send 5 messages.", "how_they_help": "Friend checks parity. Fix if error. Discuss reliability."},
-        {"subtask_id": "1.10", "what_to_do": "Invent a new programming language using 5 visual symbols. Write a 10-line program.", "how_they_help": "Teach to family member. Run program. Debug together."}
+        {"subtask_id": "1.1", "what_to_do": "Use two colors of paper (red and blue). Red = clap hands, blue = jump.", "how_they_help": "Hold up red paper, wait for clap. Hold up blue, wait for jump. Repeat 3 times."},
+        {"subtask_id": "1.2", "what_to_do": "On used paper, draw red dot, blue dot, red dot. Point to each.", "how_they_help": "Child claps (red) or jumps (blue). Smile after correct sequence."},
+        {"subtask_id": "1.3", "what_to_do": "Draw a 5-step code (red, red, blue, red, blue) on scrap paper.", "how_they_help": "Stand back. If mistake, point to dot again. Clap when finished."},
+        {"subtask_id": "1.4", "what_to_do": "Draw tower pattern: red block, blue block, red block. Use colored stones/buttons.", "how_they_help": "Give 6 stones (3 red, 3 blue). Child copies tower. Compare drawing."},
+        {"subtask_id": "1.5", "what_to_do": "Assign clap = A, jump = B. Write 'A B A' on paper.", "how_they_help": "Child performs clap, jump, clap. Then tries own initial."},
+        {"subtask_id": "1.6", "what_to_do": "Draw 3 strips: red, blue, red. Say 'The cat sat' is this code (by pointing).", "how_they_help": "Point to each strip. Child writes or signs 3-word story back."},
+        {"subtask_id": "1.7", "what_to_do": "Hide coin under cushion. Write 'red = go to sofa, blue = look under cushion.'", "how_they_help": "Hand code paper. Walk behind silently. Celebrate when found."},
+        {"subtask_id": "1.8", "what_to_do": "Give green leaf or scrap. Say 'Invent a new symbol for Dad.'", "how_they_help": "Child draws symbol (e.g., star). You nod and use it next time."},
+        {"subtask_id": "1.9", "what_to_do": "Child writes 4-step code for you using simple drawings.", "how_they_help": "You perform wrong action. Child corrects by pointing. Then you do correctly."},
+        {"subtask_id": "1.10", "what_to_do": "Line up 5 cups with red/blue dots. Give red/blue buttons/seeds.", "how_they_help": "Use water clock or slow count. Child sorts into matching cups. Repeat to beat time."}
       ]
     },
     {
       "main_task_id": 2,
-      "main_task_name": "Tuesday: Advanced Physics – Light, Optics & Shadows",
+      "main_task_name": "Tuesday: Shadow Physics & Light Play ",
       "subtasks": [
-        {"subtask_id": "2.1", "what_to_do": "Measure shadow length every hour for 8 hours. Graph length vs time.", "how_they_help": "Calculate rate of change. Predict shadow length at 5 PM. Verify."},
-        {"subtask_id": "2.2", "what_to_do": "Build a pinhole camera (cardboard box, wax paper, small hole).", "how_they_help": "Project an inverted image of a candle or lamp. Draw observation."},
-        {"subtask_id": "2.3", "what_to_do": "Use two mirrors to create a periscope. See around a corner.", "how_they_help": "Draw light ray diagram. Calculate angle of incidence and reflection."},
-        {"subtask_id": "2.4", "what_to_do": "Shine light through water, oil, and glass. Measure refraction angle.", "how_they_help": "Use protractor. Compare bending in each medium. Write conclusion."},
-        {"subtask_id": "2.5", "what_to_do": "Create a color wheel (red, yellow, blue). Spin fast. Observe white.", "how_they_help": "Explain color addition. Write 3 examples from real life."},
-        {"subtask_id": "2.6", "what_to_do": "Use a convex lens (magnifying glass) to focus sunlight on paper.", "how_they_help": "Measure focal length. Calculate magnification. Never leave unattended."},
-        {"subtask_id": "2.7", "what_to_do": "Build a simple spectrometer (CD or DVD piece, cardboard tube).", "how_they_help": "Look at light bulb. Draw spectrum. Compare to sunlight."},
-        {"subtask_id": "2.8", "what_to_do": "Place a coin in a cup. Move back until coin hidden. Add water. Coin reappears.", "how_they_help": "Explain refraction. Calculate refractive index of water."},
-        {"subtask_id": "2.9", "what_to_do": "Create a shadow theater play (5 minutes, 3 characters, plot).", "how_they_help": "Perform for family. Record on phone. Critique your own work."},
-        {"subtask_id": "2.10", "what_to_do": "Research one optical illusion. Recreate it with paper and light.", "how_they_help": "Write 1-page explanation of why it works. Share with class."}
+        {"subtask_id": "2.1", "what_to_do": "Place toy on white paper near sunny window.", "how_they_help": "Hold paper steady. Child traces shadow with pencil. You demonstrate first."},
+        {"subtask_id": "2.2", "what_to_do": "Use candle/oil lamp or strong sunlight on wall.", "how_they_help": "Model dog shadow with hands. Child tries rabbit, bird. Applaud each."},
+        {"subtask_id": "2.3", "what_to_do": "Toy 10 cm from wall. Move light source closer and farther.", "how_they_help": "Child moves light → shadow grows. Moves away → shrinks. Ask 'Big or small?' Child points."},
+        {"subtask_id": "2.4", "what_to_do": "Roll ball slowly across floor near wall with sunlight.", "how_they_help": "You draw shadow at start. Child draws middle. You draw end. Compare."},
+        {"subtask_id": "2.5", "what_to_do": "Use small mirror or shiny lid. Tape to book. Reflect sunlight.", "how_they_help": "Child angles mirror to reflect light onto wall. Moves mirror to move shadow. Clap."},
+        {"subtask_id": "2.6", "what_to_do": "Stick pencil upright in clay/mud on sunny windowsill.", "how_they_help": "9 AM mark shadow. 10 AM another stone. 11 AM another."},
+        {"subtask_id": "2.7", "what_to_do": "Cut tree shape from cardboard. Tape to stick.", "how_they_help": "Sunlight behind white sheet. Child moves puppet for 10-sec silent story."},
+        {"subtask_id": "2.8", "what_to_do": "Place three toys: tall bottle, flat book, small ball.", "how_they_help": "Ask 'Which shadow longest?' Child guesses. Test with same light. Compare."},
+        {"subtask_id": "2.9", "what_to_do": "Wrap red cloth over flashlight or use colored glass.", "how_they_help": "Shine on white paper. Child places toy → colored shadow. Then blue. Child names colors."},
+        {"subtask_id": "2.10", "what_to_do": "Same cup on same windowsill at different times.", "how_they_help": "9 AM child draws shadow. 12 PM different color. 3 PM third color. Compare."}
       ]
     },
     {
       "main_task_id": 3,
-      "main_task_name": "Wednesday: Engineering & Simple Machines – Advanced",
+      "main_task_name": "Wednesday: Indoor Obstacle with Visual Cues",
       "subtasks": [
-        {"subtask_id": "3.1", "what_to_do": "Build a compound lever (two spoons and a fulcrum) to lift a heavy book.", "how_they_help": "Calculate mechanical advantage (load/effort). Compare to single lever."},
-        {"subtask_id": "3.2", "what_to_do": "Design a pulley system to lift a 1 kg weight using only string and broomsticks.", "how_they_help": "Use 2 fixed and 2 movable pulleys. Calculate ideal mechanical advantage."},
-        {"subtask_id": "3.3", "what_to_do": "Build a wheel and axle with a pencil and cardboard circles. Lift a small weight.", "how_they_help": "Vary wheel size. Measure effort needed. Graph relationship."},
-        {"subtask_id": "3.4", "what_to_do": "Create an inclined plane with variable slope (use books and plank).", "how_they_help": "Roll a marble up. Measure force with rubber band stretch. Find optimal angle."},
-        {"subtask_id": "3.5", "what_to_do": "Build a screw from a pencil and tape (spiral ramp).", "how_they_help": "Lift a small object. Compare to lifting directly. Write advantage."},
-        {"subtask_id": "3.6", "what_to_do": "Design a wedge to split a soft object (clay or foam).", "how_they_help": "Vary wedge angle. Measure force. Find most efficient angle."},
-        {"subtask_id": "3.7", "what_to_do": "Build a gear system with cardboard teeth (two gears meshing).", "how_they_help": "Count teeth. Calculate gear ratio. Change direction of rotation."},
-        {"subtask_id": "3.8", "what_to_do": "Create a Rube Goldberg machine with 5 steps (e.g., marble rolls → hits domino → pulls lever).", "how_they_help": "Draw diagram. Build. Test. Troubleshoot failures."},
-        {"subtask_id": "3.9", "what_to_do": "Calculate work done (force × distance) for 3 different machines you built.", "how_they_help": "Use spring scale if available. Compare efficiency."},
-        {"subtask_id": "3.10", "what_to_do": "Write a 2-page report on 'Simple machines in a bicycle'. Include drawings.", "how_they_help": "Identify lever, wheel, screw, pulley, inclined plane, wedge. Present."}
+        {"subtask_id": "3.1", "what_to_do": "Draw living room: mat, table, chair. Mark 5 obstacles.", "how_they_help": "Point to furniture. Child draws shapes. Then mark pillow, book."},
+        {"subtask_id": "3.2", "what_to_do": "Write on scraps: CRAWL, HOP, SPIN, CLAP, FREEZE.", "how_they_help": "You write CRAWL. Child copies or draws stick figure."},
+        {"subtask_id": "3.3", "what_to_do": "Place START at door, END at window. Command cards between.", "how_they_help": "Walk course first. Child watches. Then child walks."},
+        {"subtask_id": "3.4", "what_to_do": "Place note 'DRAW A TRIANGLE' in middle.", "how_they_help": "Keep slate nearby. Child stops, draws triangle, shows you, continues."},
+        {"subtask_id": "3.5", "what_to_do": "Use sand timer or count heartbeats.", "how_they_help": "Start at first obstacle. Stop at END. Show time with claps or fingers."},
+        {"subtask_id": "3.6", "what_to_do": "Move two command cards closer (HOP then SPIN side by side).", "how_they_help": "Child runs again. Compare time. If faster, high five."},
+        {"subtask_id": "3.7", "what_to_do": "Put rope or drawn line on floor between obstacles.", "how_they_help": "Demonstrate walking on line. Child copies. If falls, restart segment."},
+        {"subtask_id": "3.8", "what_to_do": "Write 'Touch line → go back 2 steps.'", "how_they_help": "Child runs. If touches line, point to line and back 2 steps. Child corrects."},
+        {"subtask_id": "3.9", "what_to_do": "Child rearranges command cards. Gestures for you to run.", "how_they_help": "You pretend not to understand. Child points to each card. You do action."},
+        {"subtask_id": "3.10", "what_to_do": "Make course for stuffed toy with only 3 actions.", "how_they_help": "Child sets HOP, CLAP, FREEZE. Moves toy's limbs through course."}
       ]
     },
     {
       "main_task_id": 4,
-      "main_task_name": "Thursday: Data Science, Statistics & Measurement",
+      "main_task_name": "Thursday: Kitchen Chemistry – Simple Reactions",
       "subtasks": [
-        {"subtask_id": "4.1", "what_to_do": "Measure the height of every family member. Calculate mean, median, mode, range.", "how_they_help": "Draw a box plot. Write interpretation."},
-        {"subtask_id": "4.2", "what_to_do": "Count how many of each color in a bag of mixed candies or buttons.", "how_they_help": "Create a pie chart and bar graph. Calculate percentages."},
-        {"subtask_id": "4.3", "what_to_do": "Measure water temperature every hour for 8 hours (cooling from hot).", "how_they_help": "Graph temperature vs time. Find cooling rate. Fit an exponential curve."},
-        {"subtask_id": "4.4", "what_to_do": "Flip a coin 100 times. Record heads/tails.", "how_they_help": "Calculate experimental probability. Compare to theoretical (0.5). Chi-square test."},
-        {"subtask_id": "4.5", "what_to_do": "Measure your pulse rate before and after exercise (jumping jacks 1 min).", "how_they_help": "Record every minute for 10 minutes. Graph recovery time."},
-        {"subtask_id": "4.6", "what_to_do": "Measure the time it takes to read 5 different pages from a book. Calculate reading speed (words/min).", "how_they_help": "Average 3 trials. Compare with family members."},
-        {"subtask_id": "4.7", "what_to_do": "Weigh 5 different fruits using a homemade balance (hanger + cups).", "how_they_help": "Calibrate with coins of known weight. Record in grams."},
-        {"subtask_id": "4.8", "what_to_do": "Measure the volume of an irregular object (stone) using water displacement.", "how_they_help": "Use measuring cup. Calculate density (mass/volume)."},
-        {"subtask_id": "4.9", "what_to_do": "Design a survey (5 questions) about favorite foods. Ask 10 people.", "how_they_help": "Create a data table. Draw a bar chart. Write findings."},
-        {"subtask_id": "4.10", "what_to_do": "Write a 1-page report on 'How statistics can be misleading'. Give 3 examples.", "how_they_help": "Include biased samples, small sample size, and misleading graphs."}
+        {"subtask_id": "4.1", "what_to_do": "Clear cup with 2 spoons baking soda.", "how_they_help": "Child pours ½ cup vinegar slowly. Watch bubbles. Child touches."},
+        {"subtask_id": "4.2", "what_to_do": "Cup ½ water, 2 spoons oil, 3 drops food color.", "how_they_help": "Child shakes gently. Watch layers. Point to line. Child draws."},
+        {"subtask_id": "4.3", "what_to_do": "4 bowls: flour, salt, sugar, baking soda.", "how_they_help": "Child adds 1 spoon vinegar to each. Only baking soda fizzes. Point. Child circles."},
+        {"subtask_id": "4.4", "what_to_do": "Tall glass: honey, dish soap, water, oil slowly.", "how_they_help": "Child watches layers. Point to each. Child draws with colors."},
+        {"subtask_id": "4.5", "what_to_do": "Dissolve 3 spoons salt in warm water. Hang string on pencil.", "how_they_help": "Windowsill 2 days. Day 3 child sees crystals. Point."},
+        {"subtask_id": "4.6", "what_to_do": "Freeze toy in ice. Two bowls: hot water, cold water.", "how_they_help": "Child drops ice in each. Watches which melts first. Point. Child records."},
+        {"subtask_id": "4.7", "what_to_do": "Child dips swab in lemon juice. Writes word on paper.", "how_they_help": "Dry 10 min. Hold near warm bulb. Brown writing appears. You sign."},
+        {"subtask_id": "4.8", "what_to_do": "Plastic bottle: 2 spoons baking soda, ½ cup vinegar, 2 drops soap.", "how_they_help": "Child watches foam eruption. Point. Child claps."},
+        {"subtask_id": "4.9", "what_to_do": "Two cups: hot water, cold water. One sugar cube each.", "how_they_help": "Child drops both. Watches which dissolves first. Count slowly. Child points."},
+        {"subtask_id": "4.10", "what_to_do": "Blank paper and crayons.", "how_they_help": "Child draws 4 boxes: volcano, oil+water, fizz test, crystals. Draws arrows."}
       ]
     },
     {
       "main_task_id": 5,
-      "main_task_name": "Friday: Advanced Storytelling, Scripting & Film",
+      "main_task_name": "Friday: Visual Storytelling (No Words)",
       "subtasks": [
-        {"subtask_id": "5.1", "what_to_do": "Write a 3-act silent film script (5 minutes). Include 3 characters, conflict, resolution.", "how_they_help": "Use only visual actions and facial expressions. No text."},
-        {"subtask_id": "5.2", "what_to_do": "Create a storyboard with 20 panels. Include camera angles (wide, close-up, over shoulder).", "how_they_help": "Label each panel with action and emotion."},
-        {"subtask_id": "5.3", "what_to_do": "Act out and record your silent film using a phone (or ask family to act).", "how_they_help": "Edit with free app (CapCut, InShot). Add background music (instrumental only)."},
-        {"subtask_id": "5.4", "what_to_do": "Analyze a 2-minute silent scene from Charlie Chaplin or Mr. Bean. Write 10 observations.", "how_they_help": "Focus on body language, pacing, and facial expressions."},
-        {"subtask_id": "5.5", "what_to_do": "Write a 500-word short story based on a single image (choose from internet or magazine).", "how_they_help": "Include exposition, rising action, climax, falling action, resolution."},
-        {"subtask_id": "5.6", "what_to_do": "Create a 'mood board' for a story (emotions, colors, locations, props).", "how_they_help": "Use collage from old magazines. Present to family."},
-        {"subtask_id": "5.7", "what_to_do": "Rewrite the ending of a famous fairy tale. Make it unexpected but logical.", "how_they_help": "Draw 6 panels of new ending. Share with sibling."},
-        {"subtask_id": "5.8", "what_to_do": "Perform a 2-minute monologue without words (only gestures and expressions).", "how_they_help": "Record. Watch yourself. Write self-critique (3 strengths, 3 improvements)."},
-        {"subtask_id": "5.9", "what_to_do": "Write a 1-page analysis of a silent movie's theme. Use evidence from scenes.", "how_they_help": "Include director's possible intent. Cite timestamps."},
-        {"subtask_id": "5.10", "what_to_do": "Create a 'making of' documentary (2 min) about your silent film.", "how_they_help": "Show storyboard, rehearsals, bloopers. Explain your creative choices."}
+        {"subtask_id": "5.1", "what_to_do": "Draw 5 pictures: wake, breakfast, play, dinner, sleep.", "how_they_help": "Mix drawings. Child arranges order. Nod or shake head. Child corrects."},
+        {"subtask_id": "5.2", "what_to_do": "Fold paper into 6 panels. Draw your morning.", "how_they_help": "You draw panel 1. Child draws panels 2–6."},
+        {"subtask_id": "5.3", "what_to_do": "Cards: HAPPY, SAD, ANGRY, SCARED.", "how_they_help": "Hold HAPPY → smile. SAD → frown. ANGRY → stomp. SCARED → hug self."},
+        {"subtask_id": "5.4", "what_to_do": "Child acts short story: 'I lost my shoe and found it'.", "how_they_help": "No recording. Child repeats. Adds paper title cards."},
+        {"subtask_id": "5.5", "what_to_do": "Favorite story scene. Act 10 seconds.", "how_they_help": "Child acts silently. You guess. If wrong, repeat with bigger gesture."},
+        {"subtask_id": "5.6", "what_to_do": "Stack 4 notes: happy, sad, angry, surprised.", "how_they_help": "Child flips fast. Faces move. Say 'Show me surprised' → child finds."},
+        {"subtask_id": "5.7", "what_to_do": "Write letter using only drawings.", "how_they_help": "You provide paper. Child draws sun (good day), rain (sad), heart (love)."},
+        {"subtask_id": "5.8", "what_to_do": "10 objects: spoon, shoe, cup, book, key, sock, ball, comb, pencil, stone.", "how_they_help": "Child picks 5 and tells story by moving objects. Watch and nod."},
+        {"subtask_id": "5.9", "what_to_do": "Retell same story using only body movements.", "how_they_help": "You pretend to be other character. Child gestures. You gesture back."},
+        {"subtask_id": "5.10", "what_to_do": "Invent 'The Quiet Monster'.", "how_they_help": "Child draws monster. Acts how it walks, eats, sleeps. You copy actions."}
       ]
     },
     {
       "main_task_id": 6,
-      "main_task_name": "Saturday: Advanced Geometry, Fractals & Symmetry",
+      "main_task_name": "Saturday: Symmetry & Mirroring (Free Materials)",
       "subtasks": [
-        {"subtask_id": "6.1", "what_to_do": "Draw a Sierpinski triangle (fractal) up to 4 iterations.", "how_they_help": "Calculate area at each iteration. Find pattern."},
-        {"subtask_id": "6.2", "what_to_do": "Create a Koch snowflake starting from an equilateral triangle. Do 3 iterations.", "how_they_help": "Measure perimeter after each step. Explain infinite perimeter."},
-        {"subtask_id": "6.3", "what_to_do": "Build a 3D symmetric structure using 50 toothpicks and clay.", "how_they_help": "Identify all planes of symmetry. Take photos from 3 angles."},
-        {"subtask_id": "6.4", "what_to_do": "Draw a tessellation (tiling pattern) using a single shape. Fill a full page.", "how_they_help": "Color with 3 colors so no same colors touch."},
-        {"subtask_id": "6.5", "what_to_do": "Create a 'golden rectangle' (ratio 1.618). Measure and verify.", "how_they_help": "Find 5 examples of golden ratio in nature or art. Write list."},
-        {"subtask_id": "6.6", "what_to_do": "Design a 3D paper polyhedron (icosahedron or dodecahedron).", "how_they_help": "Calculate number of faces, edges, vertices. Verify Euler's formula (V - E + F = 2)."},
-        {"subtask_id": "6.7", "what_to_do": "Use a compass and straightedge to construct a regular pentagon.", "how_they_help": "Write step-by-step instructions. Measure interior angles."},
-        {"subtask_id": "6.8", "what_to_do": "Draw a hyperbolic pattern using circles (Apollonian gasket). Do 4 levels.", "how_they_help": "Color each level differently. Explain infinite nesting."},
-        {"subtask_id": "6.9", "what_to_do": "Create a kaleidoscope pattern using 3 mirrors at 60° angles.", "how_they_help": "Draw what you see. Calculate number of reflections."},
-        {"subtask_id": "6.10", "what_to_do": "Write a 1-page essay on 'Symmetry in Islamic art or Escher's work'.", "how_they_help": "Include 3 images. Analyze mathematical principles."}
+        {"subtask_id": "6.1", "what_to_do": "Fold paper in half. Paint on one side only.", "how_they_help": "Fold again and press. Open to see mirror image. Point to both sides."},
+        {"subtask_id": "6.2", "what_to_do": "Build half a stone/stick tower (left side only).", "how_they_help": "Child mirrors same objects on right side. Check. Point to mismatch."},
+        {"subtask_id": "6.3", "what_to_do": "Draw vertical line. Left half of a face.", "how_they_help": "Child draws right half to match. Nod or point to fix."},
+        {"subtask_id": "6.4", "what_to_do": "Small mirror or still water in bowl.", "how_they_help": "Child looks in mirror and writes name so it looks correct in mirror."},
+        {"subtask_id": "6.5", "what_to_do": "Fold paper twice. Cut small shapes from edges.", "how_they_help": "Unfold. Symmetrical pattern. Count matching sides together."},
+        {"subtask_id": "6.6", "what_to_do": "Draw line on tray. 10 small pebbles/beans.", "how_they_help": "Child places 3 left. Mirrors on right. Check. Repeat with 5."},
+        {"subtask_id": "6.7", "what_to_do": "Stand facing child like a mirror.", "how_they_help": "You raise right hand. Child raises left. Touch nose → opposite hand."},
+        {"subtask_id": "6.8", "what_to_do": "Find 5 things same on both sides.", "how_they_help": "Walk together. Child points to plate, cup, book, spoon, window. Nod."},
+        {"subtask_id": "6.9", "what_to_do": "Fold paper. Draw half monster on fold.", "how_they_help": "Child cuts or traces other half. Opens. Two-headed monster. Clap."},
+        {"subtask_id": "6.10", "what_to_do": "Two small mirrors at 90° (or polished lids).", "how_they_help": "Child puts small toy between. Sees infinite reflections. Count toys."}
       ]
     },
     {
       "main_task_id": 7,
-      "main_task_name": "Sunday: Sound Physics – Visualization & Wave Mechanics",
+      "main_task_name": "Sunday: Vibration & Rhythm (Visualized Sound – No Speaker)",
       "subtasks": [
-        {"subtask_id": "7.1", "what_to_do": "Create a Chladni plate (stretch plastic over bowl, sprinkle sand). Tap with spoon.", "how_they_help": "Observe patterns at different tap points. Photograph. Explain nodes and antinodes."},
-        {"subtask_id": "7.2", "what_to_do": "Build a string telephone with 20 meters of string. Test with different tensions.", "how_they_help": "Measure clarity (1-10). Graph tension vs clarity."},
-        {"subtask_id": "7.3", "what_to_do": "Fill 8 bottles with different water levels. Tune to a musical scale (do re mi...).", "how_they_help": "Play a simple song. Calculate frequency based on water height."},
-        {"subtask_id": "7.4", "what_to_do": "Stretch a rubber band across a box. Pluck and measure vibration frequency (count vibrations/sec).", "how_they_help": "Vary tension by adding weights. Graph frequency vs tension."},
-        {"subtask_id": "7.5", "what_to_do": "Use a slinky (or coiled spring) to demonstrate longitudinal waves. Push and pull.", "how_they_help": "Draw compression and rarefaction. Measure wavelength."},
-        {"subtask_id": "7.6", "what_to_do": "Place a speaker (or phone) near a balloon with rice. Observe patterns at different volumes.", "how_they_help": "Draw rice patterns at low, medium, high volume. Explain amplitude."},
-        {"subtask_id": "7.7", "what_to_do": "Build a simple oscilloscope using a laser pointer and a vibrating mirror (tape to speaker).", "how_they_help": "Project onto wall. Draw wave pattern for different sounds."},
-        {"subtask_id": "7.8", "what_to_do": "Measure speed of sound by clapping and echo (against far wall). Measure time with stopwatch.", "how_they_help": "Calculate distance/time. Compare to known value (343 m/s)."},
-        {"subtask_id": "7.9", "what_to_do": "Research how deaf scientists study sound (e.g., using visual oscilloscopes, tactile feedback).", "how_they_help": "Write 1-page summary. Include 3 tools or methods."},
-        {"subtask_id": "7.10", "what_to_do": "Design a 'visual sound' artwork: represent a song using only colors, lines, and shapes.", "how_they_help": "Explain your choices (e.g., loud=big circle, high pitch=thin line). Display."}
+        {"subtask_id": "7.1", "what_to_do": "Metal pot on table. Child puts hand on table near pot.", "how_they_help": "Tap pot hard with spoon. Feel vibration. Stop. Feel nothing. Compare."},
+        {"subtask_id": "7.2", "what_to_do": "Plastic wrap over bowl. Sprinkle rice on top.", "how_they_help": "Child taps bowl from below. Rice jumps. Point to jumping rice."},
+        {"subtask_id": "7.3", "what_to_do": "Rubber bands over shoebox.", "how_they_help": "Child plucks. Sees band vibrate. Draw wavy line for 'vibration'."},
+        {"subtask_id": "7.4", "what_to_do": "Two cups with string through bottom.", "how_they_help": "Pull string tight. Child feels cup vibrate when you pluck string."},
+        {"subtask_id": "7.5", "what_to_do": "Tap table pattern: tap, tap, pause, tap.", "how_they_help": "Child watches your hand. Copies pattern. Nod. Increase length."},
+        {"subtask_id": "7.6", "what_to_do": "3 glasses different water levels.", "how_they_help": "Child taps each. Sees water move. Point to high vs low water."},
+        {"subtask_id": "7.7", "what_to_do": "Blow up balloon. Hold near child's cheek.", "how_they_help": "You hum (child cannot hear). Child feels balloon vibrate on cheek."},
+        {"subtask_id": "7.8", "what_to_do": "Collect 3 items: spoon, metal pan, plastic bowl.", "how_they_help": "Child taps each and feels vibration. Records with drawing."},
+        {"subtask_id": "7.9", "what_to_do": "Metal spoon and plastic spoon. Tap both on table.", "how_they_help": "Child feels both. Points to which vibrates longer (metal). Write it."},
+        {"subtask_id": "7.10", "what_to_do": "Large pot on floor. Child stands barefoot.", "how_they_help": "Tap pot with stick. Child feels floor vibration. Invents dance move."}
       ]
     }
   ],
   "cannot_speak": [
     {
       "main_task_id": 1,
-      "main_task_name": "Monday: Advanced Written & Symbolic Logic",
+      "main_task_name": "Monday: Picture Card Communication (Low-Cost)",
       "subtasks": [
-        {"subtask_id": "1.1", "what_to_do": "Create a formal logic argument with premises and conclusion (e.g., All humans are mortal. Socrates is human. Therefore...).", "how_they_help": "Write in symbols (∀, ∃, →, ∧, ∨, ¬). Test with truth table."},
-        {"subtask_id": "1.2", "what_to_do": "Design a 10-question quiz on a subject you know well. Write questions and answers.", "how_they_help": "Give to sibling. Grade their answers. Write feedback."},
-        {"subtask_id": "1.3", "what_to_do": "Write a 500-word persuasive essay on a debate topic (e.g., homework should be banned).", "how_they_help": "Include 3 arguments and counterarguments. Conclude strongly."},
-        {"subtask_id": "1.4", "what_to_do": "Translate a 1-page story into 20 emojis or symbols. Friend decodes.", "how_they_help": "Compare accuracy. Discuss ambiguity in symbols."},
-        {"subtask_id": "1.5", "what_to_do": "Write a formal letter to a local leader about an issue (littering, streetlights).", "how_they_help": "Use proper format (date, address, subject, salutation, body, closing)."},
-        {"subtask_id": "1.6", "what_to_do": "Create a 'decision tree' for troubleshooting a common problem (e.g., why won't my phone charge?).", "how_they_help": "Include 5 yes/no questions. Lead to 5 possible solutions."},
-        {"subtask_id": "1.7", "what_to_do": "Write a 2-page research proposal on a science topic (e.g., growing plants without soil).", "how_they_help": "Include hypothesis, materials, procedure, expected results."},
-        {"subtask_id": "1.8", "what_to_do": "Design a new board game. Write rules (500 words). Include win condition.", "how_they_help": "Play with family. Revise rules based on feedback."},
-        {"subtask_id": "1.9", "what_to_do": "Write a critical review of a movie or book (500 words).", "how_they_help": "Include plot summary, strengths, weaknesses, rating (1-5)."},
-        {"subtask_id": "1.10", "what_to_do": "Create a glossary of 20 advanced vocabulary words related to your favorite subject.", "how_they_help": "Write definition, sentence, and synonym for each. Quiz yourself tomorrow."}
+        {"subtask_id": "1.1", "what_to_do": "Draw or cut pictures: water, food, toilet, sleep, play, hurt, help, want, yes, no.", "how_they_help": "Hold each finished card; child nods."},
+        {"subtask_id": "1.2", "what_to_do": "Child holds up 'water' card. You bring water.", "how_they_help": "Wait for child to initiate; do not prompt verbally."},
+        {"subtask_id": "1.3", "what_to_do": "Show 'play' and 'sleep'. Child points to one.", "how_they_help": "Do activity child chose immediately."},
+        {"subtask_id": "1.4", "what_to_do": "Offer disliked food. Child holds up 'no'.", "how_they_help": "Remove food; nod respectfully."},
+        {"subtask_id": "1.5", "what_to_do": "Place 'want' + 'water' in sequence.", "how_they_help": "Clap; bring water."},
+        {"subtask_id": "1.6", "what_to_do": "Hold 'hurt' card, then point to body part.", "how_they_help": "Check part; give bandage if needed."},
+        {"subtask_id": "1.7", "what_to_do": "Hold 'sad' after dropping toy.", "how_they_help": "Hug child; help pick up toy."},
+        {"subtask_id": "1.8", "what_to_do": "Try to open jar, fail, hold up 'help'.", "how_they_help": "Open jar; thumbs up."},
+        {"subtask_id": "1.9", "what_to_do": "Show 'play' to sibling. Sibling starts game.", "how_they_help": "Sibling obeys card without speaking."},
+        {"subtask_id": "1.10", "what_to_do": "Draw new card (e.g., 'outside'). Show you.", "how_they_help": "Learn the card; use it next time."}
       ]
     },
     {
       "main_task_id": 2,
-      "main_task_name": "Tuesday: Advanced Mathematics (Non-Verbal)",
+      "main_task_name": "Tuesday: Visual Pattern Coding (No Speech)",
       "subtasks": [
-        {"subtask_id": "2.1", "what_to_do": "Solve 5 linear equations (e.g., 2x + 3 = 11). Show steps with only numbers and symbols.", "how_they_help": "Check by substitution. Write verification."},
-        {"subtask_id": "2.2", "what_to_do": "Graph 3 linear functions (y = 2x, y = -x + 3, y = 4). Label intercepts.", "how_they_help": "Find intersection points. Calculate slope."},
-        {"subtask_id": "2.3", "what_to_do": "Calculate area and perimeter of 5 irregular shapes (draw on graph paper).", "how_they_help": "Use approximation (count squares). Compare to formula where possible."},
-        {"subtask_id": "2.4", "what_to_do": "Solve a system of two equations using substitution and elimination.", "how_they_help": "Example: x + y = 10, x - y = 2 → x=6, y=4. Verify."},
-        {"subtask_id": "2.5", "what_to_do": "Calculate the volume of 3 household objects (box, can, ball). Use formulas.", "how_they_help": "Measure dimensions with ruler. Compare to water displacement."},
-        {"subtask_id": "2.6", "what_to_do": "Create a Pythagorean theorem proof using paper squares (a² + b² = c²).", "how_they_help": "Cut squares for 3-4-5 triangle. Arrange to show equality."},
-        {"subtask_id": "2.7", "what_to_do": "Calculate simple and compound interest on a loan of ₹1000 at 5% for 3 years.", "how_they_help": "Show formulas. Compare total paid."},
-        {"subtask_id": "2.8", "what_to_do": "Draw a 30-60-90 triangle and a 45-45-90 triangle. Calculate side ratios.", "how_they_help": "Use trigonometric ratios (sin, cos, tan). Label angles."},
-        {"subtask_id": "2.9", "what_to_do": "Solve 5 word problems involving percentages (discount, tax, tip).", "how_they_help": "Write equation for each. Show all steps."},
-        {"subtask_id": "2.10", "what_to_do": "Create a math puzzle that requires 5 steps to solve. Exchange with a friend.", "how_they_help": "Solve each other's puzzle. Discuss difficulty."}
+        {"subtask_id": "2.1", "what_to_do": "Show red paper = clap. Blue paper = jump.", "how_they_help": "Hold red; child claps. Blue; child jumps."},
+        {"subtask_id": "2.2", "what_to_do": "Draw red, blue, red dots. Point to first.", "how_they_help": "Point to each dot; smile when child performs."},
+        {"subtask_id": "2.3", "what_to_do": "Draw red, red, blue, red, blue on note. Hand to child.", "how_they_help": "Stand back; if mistake, point to dot again."},
+        {"subtask_id": "2.4", "what_to_do": "Draw red block, blue block, red block. Give 6 blocks.", "how_they_help": "Compare drawing to tower; nod or shake head."},
+        {"subtask_id": "2.5", "what_to_do": "Write 'A B A' on paper. Clap=A, jump=B.", "how_they_help": "Demonstrate once; child performs clap,jump,clap."},
+        {"subtask_id": "2.6", "what_to_do": "Hide coin. Write 'red=sofa, blue=cushion'.", "how_they_help": "Walk behind silently; celebrate when found."},
+        {"subtask_id": "2.7", "what_to_do": "Give green paper. Gesture 'invent symbol for Dad'.", "how_they_help": "Nod; use symbol next time."},
+        {"subtask_id": "2.8", "what_to_do": "Child writes 4-step code. You pretend not to understand.", "how_they_help": "Perform wrong action; child corrects by pointing."},
+        {"subtask_id": "2.9", "what_to_do": "Line 5 cups with dots. Child sorts buttons. Sibling counts.", "how_they_help": "Sibling shows count; child races."},
+        {"subtask_id": "2.10", "what_to_do": "Draw red=clap, blue=jump, green=spin on poster.", "how_they_help": "Hang poster; family uses for morning warm-up."}
       ]
     },
     {
       "main_task_id": 3,
-      "main_task_name": "Wednesday: Independent Science Research (No Speech)",
+      "main_task_name": "Wednesday: Shadow Physics & Light Play (Family, No Speaking)",
       "subtasks": [
-        {"subtask_id": "3.1", "what_to_do": "Choose a science question (e.g., Do plants grow faster with music?). Write hypothesis.", "how_they_help": "Formulate null hypothesis and alternative hypothesis."},
-        {"subtask_id": "3.2", "what_to_do": "Design a controlled experiment. Identify independent, dependent, and controlled variables.", "how_they_help": "List materials. Write step-by-step procedure."},
-        {"subtask_id": "3.3", "what_to_do": "Run the experiment for 5 days. Take daily measurements and photos.", "how_they_help": "Record data in a table. Note any anomalies."},
-        {"subtask_id": "3.4", "what_to_do": "Graph your results (line or bar graph). Calculate averages.", "how_they_help": "Add error bars if you have multiple trials."},
-        {"subtask_id": "3.5", "what_to_do": "Write a 2-page lab report: abstract, intro, method, results, discussion, conclusion.", "how_they_help": "Include limitations and suggestions for future research."},
-        {"subtask_id": "3.6", "what_to_do": "Research 3 scientific papers on the same topic. Write a literature review (1 page).", "how_they_help": "Compare findings. Note disagreements."},
-        {"subtask_id": "3.7", "what_to_do": "Create a scientific poster (A3 paper) summarizing your experiment.", "how_they_help": "Use graphs, bullet points, images. Display for family."},
-        {"subtask_id": "3.8", "what_to_do": "Write a 1-page critique of your own experiment. Suggest 3 improvements.", "how_they_help": "Be honest about errors or biases."},
-        {"subtask_id": "3.9", "what_to_do": "Design a follow-up experiment based on your results. Write procedure.", "how_they_help": "Change one variable. Predict outcome."},
-        {"subtask_id": "3.10", "what_to_do": "Write a 300-word abstract suitable for a science fair. Include keywords.", "how_they_help": "Summarize question, method, result, conclusion in 1 paragraph."}
+        {"subtask_id": "3.1", "what_to_do": "Place toy on white paper near sunny window. Trace shadow.", "how_they_help": "Hold paper steady; trace one corner as example."},
+        {"subtask_id": "3.2", "what_to_do": "Use sunlight or candle. Each makes hand shadow.", "how_they_help": "You make dog; child bird; sibling rabbit."},
+        {"subtask_id": "3.3", "what_to_do": "Toy 10 cm from wall. Move light closer/away.", "how_they_help": "Point to big shadow; point to small shadow."},
+        {"subtask_id": "3.4", "what_to_do": "Roll ball slowly near wall with light.", "how_they_help": "You draw start; child middle; sibling end."},
+        {"subtask_id": "3.5", "what_to_do": "Stick pencil in clay on sunny sill.", "how_they_help": "9 AM child marks; 10 AM sibling; 11 AM you."},
+        {"subtask_id": "3.6", "what_to_do": "Cut shapes from cardboard. Tape to sticks. Light on sheet.", "how_they_help": "Each moves puppet; child directs with pointing."},
+        {"subtask_id": "3.7", "what_to_do": "Place tall bottle, flat book, small ball. Each guesses.", "how_they_help": "Write guesses; test; child points to winner."},
+        {"subtask_id": "3.8", "what_to_do": "Wrap red cloth over light. Then blue.", "how_they_help": "Each puts hand in colored shadow; child names color."},
+        {"subtask_id": "3.9", "what_to_do": "Draw each family member's shadow at 12 PM.", "how_they_help": "Stand still; child draws."},
+        {"subtask_id": "3.10", "what_to_do": "Same cup on sill. Each draws at different hour.", "how_they_help": "You 9 AM; child 12 PM; sibling 3 PM; compare."}
       ]
     },
     {
       "main_task_id": 4,
-      "main_task_name": "Thursday: Technical Writing & Instructions",
+      "main_task_name": "Thursday: Kitchen Chemistry – Visual Reactions (Family)",
       "subtasks": [
-        {"subtask_id": "4.1", "what_to_do": "Write a 10-step user manual for a household appliance (fan, rice cooker).", "how_they_help": "Include warnings, diagrams, troubleshooting."},
-        {"subtask_id": "4.2", "what_to_do": "Create a 5-minute video tutorial (silent) on how to solve a Rubik's cube. Use text overlays.", "how_they_help": "Edit with free software. Add captions."},
-        {"subtask_id": "4.3", "what_to_do": "Write a recipe for a complex dish (e.g., biryani) with exact measurements and timings.", "how_they_help": "Include nutritional information and serving size."},
-        {"subtask_id": "4.4", "what_to_do": "Design an instruction sheet for assembling a piece of flat-pack furniture from scratch.", "how_they_help": "Use only diagrams and arrows. No words."},
-        {"subtask_id": "4.5", "what_to_do": "Write a guide on 'How to study for an exam' (500 words).", "how_they_help": "Include spaced repetition, active recall, and pomodoro technique."},
-        {"subtask_id": "4.6", "what_to_do": "Create a troubleshooting flowchart for a common tech problem (WiFi not working).", "how_they_help": "Include 10 decision points. Test on family member."},
-        {"subtask_id": "4.7", "what_to_do": "Write a safety manual for a chemistry lab at home (5 rules with explanations).", "how_they_help": "Include first aid for spills, burns, and eye exposure."},
-        {"subtask_id": "4.8", "what_to_do": "Write a 1-page guide on 'How to give a silent presentation'.", "how_they_help": "Include tips on body language, visual aids, pacing."},
-        {"subtask_id": "4.9", "what_to_do": "Document a process you did today (e.g., laundry) in 15 steps. Time each step.", "how_they_help": "Identify bottlenecks. Suggest efficiency improvements."},
-        {"subtask_id": "4.10", "what_to_do": "Write a beginner's guide to a programming language (Python or Scratch) in 500 words.", "how_they_help": "Include 'Hello World' example and 3 basic commands."}
+        {"subtask_id": "4.1", "what_to_do": "2 spoons baking soda in cup. Pour ½ cup vinegar.", "how_they_help": "Family watches bubbles; everyone claps."},
+        {"subtask_id": "4.2", "what_to_do": "½ water, 2 spoons oil, 3 drops color. Shake.", "how_they_help": "Each points to line between oil and water."},
+        {"subtask_id": "4.3", "what_to_do": "4 bowls: flour, salt, sugar, baking soda. Add vinegar.", "how_they_help": "Family points to fizzes; child circles it."},
+        {"subtask_id": "4.4", "what_to_do": "Tall glass: honey, dish soap, water, oil slowly.", "how_they_help": "Each points to layer; child names order."},
+        {"subtask_id": "4.5", "what_to_do": "Dissolve 3 spoons salt in warm water. Hang string.", "how_they_help": "Each morning family looks; child points to crystals."},
+        {"subtask_id": "4.6", "what_to_do": "Freeze toy in ice. Two bowls: hot water, cold water.", "how_they_help": "Each points to which melts first; child records."},
+        {"subtask_id": "4.7", "what_to_do": "Write with lemon juice. Dry. Near bulb, word appears.", "how_they_help": "Family reads word together (silently or signs)."},
+        {"subtask_id": "4.8", "what_to_do": "Bottle: baking soda, vinegar, 2 drops soap.", "how_they_help": "Family watches foam climb; child claps."},
+        {"subtask_id": "4.9", "what_to_do": "Draw 4 experiments on one paper.", "how_they_help": "Each points to favorite; child adds star."},
+        {"subtask_id": "4.10", "what_to_do": "Child blindfolded. Family puts sugar, salt, lemon on tongue.", "how_they_help": "Child draws happy or sad face; family laughs."}
       ]
     },
     {
       "main_task_id": 5,
-      "main_task_name": "Friday: Non-Verbal Film Criticism & Analysis",
+      "main_task_name": "Friday: Visual Storytelling – Family Story Night",
       "subtasks": [
-        {"subtask_id": "5.1", "what_to_do": "Watch a 10-minute silent film (e.g., Chaplin, Keaton). Write a 500-word analysis.", "how_they_help": "Focus on cinematography, acting, pacing, and storytelling without dialogue."},
-        {"subtask_id": "5.2", "what_to_do": "Compare two silent film scenes from different eras (1920s vs 2010s).", "how_they_help": "Create a comparison table (10 criteria). Write conclusion."},
-        {"subtask_id": "5.3", "what_to_do": "Analyze the use of color in a modern movie without dialogue (e.g., first 10 min of Wall-E).", "how_they_help": "Write 1 page on how color conveys emotion."},
-        {"subtask_id": "5.4", "what_to_do": "Write a director's commentary for a 5-minute silent scene you created.", "how_they_help": "Explain why you chose each gesture, prop, and camera angle."},
-        {"subtask_id": "5.5", "what_to_do": "Critique a peer's silent film (real or hypothetical). Write 3 strengths and 3 improvements.", "how_they_help": "Use constructive, specific language. Avoid vague praise."},
-        {"subtask_id": "5.6", "what_to_do": "Research the history of silent cinema. Write a 1-page timeline (1880-1930).", "how_they_help": "Include key inventors, actors, and technological advances."},
-        {"subtask_id": "5.7", "what_to_do": "Write a 300-word review of a modern movie that has very little dialogue (e.g., The Revenant).", "how_they_help": "Rate 1-5 stars. Justify rating."},
-        {"subtask_id": "5.8", "what_to_do": "Create a storyboard for a silent film adaptation of a famous poem.", "how_they_help": "Include 12 panels. Add notes on lighting and emotion."},
-        {"subtask_id": "5.9", "what_to_do": "Write an essay on 'How facial expressions replace dialogue in silent films'.", "how_they_help": "Use 3 specific examples. Cite timestamps."},
-        {"subtask_id": "5.10", "what_to_do": "Interview a family member about their favorite silent movie (or ask them to watch one). Write Q&A.", "how_they_help": "Ask 5 questions. Record their answers verbatim."}
+        {"subtask_id": "5.1", "what_to_do": "Gesture 'Draw a happy time with our family.'", "how_they_help": "Give paper and crayons; do not guide."},
+        {"subtask_id": "5.2", "what_to_do": "Draw 5 mixed birthday pictures. Child puts in order.", "how_they_help": "Family watches; nod when correct."},
+        {"subtask_id": "5.3", "what_to_do": "Act 'no running inside' (walk slowly, point to floor).", "how_they_help": "Family guesses; clap when correct."},
+        {"subtask_id": "5.4", "what_to_do": "You act: 'Baby cried. Mom hugged. Baby smiled.'", "how_they_help": "Repeat twice; child draws three parts."},
+        {"subtask_id": "5.5", "what_to_do": "Act simple joke (slip on banana, shrug).", "how_they_help": "Family laughs; child bows."},
+        {"subtask_id": "5.6", "what_to_do": "Draw rules: no yelling (finger on lips), take turns.", "how_they_help": "Hang on wall; child points when needed."},
+        {"subtask_id": "5.7", "what_to_do": "Act Grandma (slow walk, glasses, knitting).", "how_they_help": "Give clue card if stuck (e.g., 'old' drawing)."},
+        {"subtask_id": "5.8", "what_to_do": "Draw on strips: 'Thank you Mom', 'Thank you Dad'. Glue chain.", "how_they_help": "You write words if needed; child draws picture."},
+        {"subtask_id": "5.9", "what_to_do": "Bring Dad's hat. Show how used (put on head).", "how_they_help": "Family watches; child points to who uses it."},
+        {"subtask_id": "5.10", "what_to_do": "Family acts scene (waking, eating, going out). Child directs.", "how_they_help": "Child points to each person; you hold camera if possible."}
       ]
     },
     {
       "main_task_id": 6,
-      "main_task_name": "Saturday: Advanced Geometry, Topology & Paper Engineering",
+      "main_task_name": "Saturday: Symmetry & Mirroring (Family)",
       "subtasks": [
-        {"subtask_id": "6.1", "what_to_do": "Build a Möbius strip. Cut along the center line. Predict result. Test.", "how_they_help": "Write a 1-page explanation of non-orientable surfaces."},
-        {"subtask_id": "6.2", "what_to_do": "Create a pop-up card with 3 different mechanisms (V-fold, parallel fold, box fold).", "how_they_help": "Draw engineering diagrams for each mechanism."},
-        {"subtask_id": "6.3", "what_to_do": "Construct a 3D model of a hyperbolic paraboloid (Pringle shape) using paper strips.", "how_they_help": "Photograph from 4 angles. Write about curvature."},
-        {"subtask_id": "6.4", "what_to_do": "Design a 3D paper lantern with at least 10 faces. Calculate surface area.", "how_they_help": "Assemble. Test with a small LED light."},
-        {"subtask_id": "6.5", "what_to_do": "Create a kirigami (cut and fold) structure that expands from flat to 3D.", "how_they_help": "Measure expansion ratio (size expanded / size flat)."},
-        {"subtask_id": "6.6", "what_to_do": "Build a geodesic dome using rolled newspaper and tape. 20 struts.", "how_they_help": "Measure strength by adding weights. Calculate load capacity."},
-        {"subtask_id": "6.7", "what_to_do": "Draw a 4D hypercube (tesseract) projection on 2D paper. Label vertices.", "how_they_help": "Write a paragraph explaining which lines represent the 4th dimension."},
-        {"subtask_id": "6.8", "what_to_do": "Create an origami modular unit (sonobe). Make 12 units. Assemble into a cube.", "how_they_help": "No glue or tape. Write instructions for one unit."},
-        {"subtask_id": "6.9", "what_to_do": "Design a paper structure that can hold a 1 kg weight for 10 seconds. Use only 1 sheet A4.", "how_they_help": "Test and redesign 3 times. Document each iteration."},
-        {"subtask_id": "6.10", "what_to_do": "Write a 2-page essay on 'The mathematics of paper folding (origami axioms)'.", "how_they_help": "Include Huzita–Hatori axioms. Give examples."}
+        {"subtask_id": "6.1", "what_to_do": "Fold paper in half. Paint one side. You press.", "how_they_help": "Open together; both point to mirror image."},
+        {"subtask_id": "6.2", "what_to_do": "Child builds left half stone tower. Sibling mirrors right.", "how_they_help": "You check; point to mismatch; sibling fixes."},
+        {"subtask_id": "6.3", "what_to_do": "Child draws left half face. You draw right half.", "how_they_help": "Compare; child thumbs up/down."},
+        {"subtask_id": "6.4", "what_to_do": "Write name backward. Hold to mirror. Family reads correct.", "how_they_help": "Each signs the name."},
+        {"subtask_id": "6.5", "what_to_do": "Each folds paper twice, cuts shapes. Unfold.", "how_they_help": "Compare snowflakes; child points to matching sides."},
+        {"subtask_id": "6.6", "what_to_do": "Draw line on tray. Child 3 pebbles left. You mirror right.", "how_they_help": "Child checks; thumbs up or corrects."},
+        {"subtask_id": "6.7", "what_to_do": "Child raises right hand. You raise left. Swap.", "how_they_help": "Laugh when wrong; try again."},
+        {"subtask_id": "6.8", "what_to_do": "Each finds one symmetrical object. Child collects.", "how_they_help": "Walk together; child points; you nod."},
+        {"subtask_id": "6.9", "what_to_do": "Fold paper. Draw half monster on fold. Open.", "how_they_help": "Each suggests name (writes/signs); child picks."},
+        {"subtask_id": "6.10", "what_to_do": "Two mirrors/lids facing 90°. Small toy between.", "how_they_help": "Each counts visible toys; child writes number."}
       ]
     },
     {
       "main_task_id": 7,
-      "main_task_name": "Sunday: Advanced Vibration & Wave Mechanics (Visual/Tactile)",
+      "main_task_name": "Sunday: Vibration & Rhythm – Family Feel the Beat",
       "subtasks": [
-        {"subtask_id": "7.1", "what_to_do": "Build a wave machine using 20 straws taped to a long strip of tape. Create a pulse.", "how_they_help": "Measure wave speed (distance/time). Reflect wave at fixed vs free end."},
-        {"subtask_id": "7.2", "what_to_do": "Create standing waves on a rope or long spring. Measure wavelength.", "how_they_help": "Calculate frequency if you know wave speed. Vary tension."},
-        {"subtask_id": "7.3", "what_to_do": "Use a tuning fork (or phone app) to vibrate a ping pong ball on a string.", "how_they_help": "Measure amplitude of swing. Graph amplitude vs distance."},
-        {"subtask_id": "7.4", "what_to_do": "Build a resonance box (empty tissue box). Stretch rubber bands across.", "how_they_help": "Pluck at different points. Identify fundamental and harmonics."},
-        {"subtask_id": "7.5", "what_to_do": "Demonstrate constructive and destructive interference with two slinkies (or two ropes).", "how_they_help": "Photograph or draw waves adding and canceling."},
-        {"subtask_id": "7.6", "what_to_do": "Build a seismograph (pen on paper, shake table). Record vibrations from jumping.", "how_they_help": "Analyze amplitude vs distance. Graph."},
-        {"subtask_id": "7.7", "what_to_do": "Use a laser pointer and a vibrating mirror to project Lissajous figures on wall.", "how_they_help": "Change frequency ratio. Draw patterns at 1:1, 2:1, 3:2."},
-        {"subtask_id": "7.8", "what_to_do": "Measure the resonant frequency of a glass by rubbing wet finger on rim.", "how_they_help": "Add water. Observe frequency decrease. Calculate using formula."},
-        {"subtask_id": "7.9", "what_to_do": "Research how deaf scientists 'hear' earthquakes (seismographs, tactile arrays).", "how_they_help": "Write 1-page report. Include 2 case studies."},
-        {"subtask_id": "7.10", "what_to_do": "Design a tactile sound device that converts audio frequency into vibration patterns.", "how_they_help": "Draw schematic. Build prototype (e.g., phone on balloon). Test with 3 songs."}
+        {"subtask_id": "7.1", "what_to_do": "Metal pot on table. Each puts hand on table.", "how_they_help": "Take turns; child points to strongest feel."},
+        {"subtask_id": "7.2", "what_to_do": "Plastic wrap over bowl. Sprinkle rice. Tap from below.", "how_they_help": "Child watches whose tap makes rice jump highest."},
+        {"subtask_id": "7.3", "what_to_do": "Rubber bands over shoebox. Each plucks.", "how_they_help": "Child points to whose finger sees most vibration."},
+        {"subtask_id": "7.4", "what_to_do": "Two cups with string. Two pull tight. Third plucks.", "how_they_help": "Child feels cup; family rotates roles."},
+        {"subtask_id": "7.5", "what_to_do": "You tap: tap,tap,pause,tap. Child copies. Child leads.", "how_they_help": "Family takes turns leading; all watch hands."},
+        {"subtask_id": "7.6", "what_to_do": "3 glasses different water. Each taps.", "how_they_help": "Child points to biggest water ripple."},
+        {"subtask_id": "7.7", "what_to_do": "Balloon. Hold to cheek humming (child feels). Then child's cheek.", "how_they_help": "Child points to who smiled first."},
+        {"subtask_id": "7.8", "what_to_do": "Each picks item (spoon, pan, bowl). Taps and feels.", "how_they_help": "Child draws; family watches."},
+        {"subtask_id": "7.9", "what_to_do": "Metal spoon and plastic spoon. Each taps both.", "how_they_help": "Family points to longer vibration; child writes winner."},
+        {"subtask_id": "7.10", "what_to_do": "Large pot on floor. Family stands barefoot circle.", "how_they_help": "Each invents dance move for strong beat; child copies."}
       ]
     }
   ],
-  "both": [
+  "cannot_hear_nor_speak": [
     {
       "main_task_id": 1,
-      "main_task_name": "Monday: Advanced Visual Programming & Logic (No Sound/Speech)",
+      "main_task_name": "Monday: Visual Schedule & Daily Routine Board",
       "subtasks": [
-        {"subtask_id": "1.1", "what_to_do": "Design a visual programming language using 10 symbols (→, ↑, ↓, ←, ⬤, ✖, ▢, △, ◇, ☆).", "how_they_help": "Write a 20-line program to draw a square on graph paper. Execute."},
-        {"subtask_id": "1.2", "what_to_do": "Create a state machine (traffic light: red→green→yellow→red). Draw states and transitions.", "how_they_help": "Simulate with colored cards. Test for 20 cycles."},
-        {"subtask_id": "1.3", "what_to_do": "Write a recursive algorithm for drawing a fractal tree using only symbols.", "how_they_help": "Draw 5 iterations on paper. Measure branch lengths."},
-        {"subtask_id": "1.4", "what_to_do": "Design a visual sort algorithm (bubble sort) using numbered cards.", "how_they_help": "Sort 10 random cards. Count number of swaps. Calculate efficiency."},
-        {"subtask_id": "1.5", "what_to_do": "Create a finite automaton that recognizes a pattern (e.g., 101). Draw state diagram.", "how_they_help": "Test with 10 binary strings. Accept/reject. Verify."},
-        {"subtask_id": "1.6", "what_to_do": "Write a visual proof for the Pythagorean theorem using cut-out squares.", "how_they_help": "Arrange to show a² + b² = c². Photograph. Write explanation."},
-        {"subtask_id": "1.7", "what_to_do": "Design a 4-bit binary adder using only visual logic gates (AND, OR, NOT).", "how_they_help": "Test with 5 additions (e.g., 0101 + 0011 = 1000)."},
-        {"subtask_id": "1.8", "what_to_do": "Create a Turing machine simulation on paper (tape, read/write head, rules).", "how_they_help": "Simulate adding two binary numbers. Record tape after each step."},
-        {"subtask_id": "1.9", "what_to_do": "Write a 1-page visual essay on 'The limits of computation' (Halting problem).", "how_they_help": "Use diagrams. Explain why some problems are unsolvable."},
-        {"subtask_id": "1.10", "what_to_do": "Invent a new visual encryption algorithm. Encrypt a 20-character message.", "how_they_help": "Give to friend. They must decrypt without key. Discuss security."}
+        {"subtask_id": "1.1", "what_to_do": "Draw or cut 5 pictures: wake, breakfast, brush teeth, play, sleep.", "how_they_help": "Give old magazines or blank paper. Let them choose."},
+        {"subtask_id": "1.2", "what_to_do": "Put pictures in order from morning to night on big paper.", "how_they_help": "Point to sun for morning, moon for night. Let them arrange."},
+        {"subtask_id": "1.3", "what_to_do": "Draw small clock or number (like 7) next to each picture.", "how_they_help": "Show watch. Help write number if needed."},
+        {"subtask_id": "1.4", "what_to_do": "Hang schedule on wall. Each morning point to first picture and do it.", "how_they_help": "Finish task → put stone/sticker next to it. Clap."},
+        {"subtask_id": "1.5", "what_to_do": "Change order of two pictures (play before breakfast). Fix it.", "how_they_help": "Point to wrong order. Let child move pictures."},
+        {"subtask_id": "1.6", "what_to_do": "Add new picture (water plants or feed pet).", "how_they_help": "Give blank card. Child draws. Nod."},
+        {"subtask_id": "1.7", "what_to_do": "Special day (birthday). Draw temporary picture and add.", "how_they_help": "Show calendar. Tape new picture on top for that day."},
+        {"subtask_id": "1.8", "what_to_do": "End of day: move all pictures to 'done' envelope.", "how_they_help": "You hold envelope. Child drops each in one by one."},
+        {"subtask_id": "1.9", "what_to_do": "Teach younger sibling or toy how to use schedule.", "how_they_help": "Watch silently. Child points to each picture and shows toy."},
+        {"subtask_id": "1.10", "what_to_do": "Make weekly schedule (Monday to Sunday).", "how_they_help": "Give 7 papers. Draw or tape pictures. Hang in a row."}
       ]
     },
     {
       "main_task_id": 2,
-      "main_task_name": "Tuesday: Advanced Optics & Electromagnetism (Visual/Tactile)",
+      "main_task_name": "Tuesday: Color Action Game (No Sound, No Speech)",
       "subtasks": [
-        {"subtask_id": "2.1", "what_to_do": "Build a simple electromagnet (nail, wire, battery). Pick up paperclips.", "how_they_help": "Vary number of coils. Graph coils vs paperclips picked."},
-        {"subtask_id": "2.2", "what_to_do": "Construct a galvanometer (compass near wire with current). Detect direction.", "how_they_help": "Reverse battery. Observe compass deflection change."},
-        {"subtask_id": "2.3", "what_to_do": "Build a spectroscope from a CD/DVD. Analyze light from different sources (bulb, candle, sun).", "how_they_help": "Draw spectra. Identify continuous vs line spectra."},
-        {"subtask_id": "2.4", "what_to_do": "Create a simple motor (battery, magnet, wire coil). Make it spin.", "how_they_help": "Troubleshoot if not spinning. Draw magnetic field lines."},
-        {"subtask_id": "2.5", "what_to_do": "Build a pinhole camera and measure image size vs object distance.", "how_they_help": "Calculate magnification. Verify with similar triangles."},
-        {"subtask_id": "2.6", "what_to_do": "Construct a lens from a water drop or ice. Magnify small text.", "how_they_help": "Measure focal length. Compare to glass lens."},
-        {"subtask_id": "2.7", "what_to_do": "Demonstrate Lenz's law with a falling magnet through a copper tube (or aluminum foil tube).", "how_they_help": "Time fall with and without tube. Explain eddy currents."},
-        {"subtask_id": "2.8", "what_to_do": "Build a simple generator (spin magnet inside coil). Light an LED.", "how_they_help": "Measure voltage with homemade galvanometer. Graph speed vs voltage."},
-        {"subtask_id": "2.9", "what_to_do": "Research Faraday's law. Write a 1-page summary with diagrams.", "how_they_help": "Include 3 real-world applications (generators, transformers, induction cooktops)."},
-        {"subtask_id": "2.10", "what_to_do": "Design a visual/tactile telegraph (two switches, two bulbs, battery). Send a 10-word message.", "how_they_help": "Create code (long flash = dot, short = dash). Friend decodes."}
+        {"subtask_id": "2.1", "what_to_do": "Red paper = clap. Blue paper = jump. Demonstrate.", "how_they_help": "Hold red → child claps. Blue → child jumps."},
+        {"subtask_id": "2.2", "what_to_do": "Draw red, blue, red dots. Point to first.", "how_they_help": "Point to each dot; smile when child performs."},
+        {"subtask_id": "2.3", "what_to_do": "Draw red, red, blue, red, blue on sticky note.", "how_they_help": "Stand back. If mistake, point to dot again."},
+        {"subtask_id": "2.4", "what_to_do": "Draw red block, blue block, red block. Give 6 blocks.", "how_they_help": "Compare tower to drawing. Nod or shake head."},
+        {"subtask_id": "2.5", "what_to_do": "Clap=A, jump=B. Write 'A B A'.", "how_they_help": "Do actions once. Child copies."},
+        {"subtask_id": "2.6", "what_to_do": "Hide coin. Write 'red=sofa, blue=cushion'.", "how_they_help": "Walk behind silently. Clap when found."},
+        {"subtask_id": "2.7", "what_to_do": "Give green paper. Gesture 'new symbol for Dad'.", "how_they_help": "Nod. Use symbol next time."},
+        {"subtask_id": "2.8", "what_to_do": "Child writes 4-step code. You do wrong action.", "how_they_help": "Child points to fix. Then do correctly. Clap."},
+        {"subtask_id": "2.9", "what_to_do": "5 cups with dots. Sort buttons. Sibling counts slowly.", "how_they_help": "Sibling shows finger count. Child races."},
+        {"subtask_id": "2.10", "what_to_do": "Draw poster: red=clap, blue=jump. Hang on wall.", "how_they_help": "Family uses poster for morning actions together."}
       ]
     },
     {
       "main_task_id": 3,
-      "main_task_name": "Wednesday: Independent STEM Research Project (No Sound/Speech)",
+      "main_task_name": "Wednesday: Shadow Play with Family (No Hearing, No Speech)",
       "subtasks": [
-        {"subtask_id": "3.1", "what_to_do": "Choose a real-world problem (e.g., water waste, plastic pollution). Write problem statement.", "how_they_help": "Research existing solutions. Cite 3 sources."},
-        {"subtask_id": "3.2", "what_to_do": "Design a low-cost prototype to solve the problem. Draw detailed schematic.", "how_they_help": "List materials (must be cheap or recycled). Estimate cost."},
-        {"subtask_id": "3.3", "what_to_do": "Build a working prototype (scale model if needed).", "how_they_help": "Test functionality. Document failures and fixes."},
-        {"subtask_id": "3.4", "what_to_do": "Design an experiment to measure your prototype's effectiveness. Run 5 trials.", "how_they_help": "Collect quantitative data (time, amount saved, force, etc.)."},
-        {"subtask_id": "3.5", "what_to_do": "Analyze data. Calculate average, standard deviation, percent improvement.", "how_they_help": "Create bar graph comparing to baseline."},
-        {"subtask_id": "3.6", "what_to_do": "Write a 3-page research paper: intro, methods, results, discussion, conclusion, references.", "how_they_help": "Use proper citation format (MLA or APA)."},
-        {"subtask_id": "3.7", "what_to_do": "Create a visual presentation (10 slides) with no text, only images and graphs.", "how_they_help": "Present to family. Use pointing to explain."},
-        {"subtask_id": "3.8", "what_to_do": "Write a 500-word abstract for a science fair. Include keywords.", "how_they_help": "Summarize problem, solution, results, impact."},
-        {"subtask_id": "3.9", "what_to_do": "Create a project poster (A2 size). Include photos, graphs, bullet points.", "how_they_help": "Display in your room. Invite family for a gallery walk."},
-        {"subtask_id": "3.10", "what_to_do": "Write a self-reflection (1 page): what worked, what failed, what you learned.", "how_they_help": "Set 3 goals for your next project."}
+        {"subtask_id": "3.1", "what_to_do": "Toy on white paper near sunny window. Trace shadow.", "how_they_help": "Hold paper. Trace one corner as example."},
+        {"subtask_id": "3.2", "what_to_do": "Sunlight or lamp. Make dog shadow. Child tries bird.", "how_they_help": "Take turns. Clap for each."},
+        {"subtask_id": "3.3", "what_to_do": "Toy 10 cm from wall. Move light closer/away.", "how_they_help": "Point to big shadow. Point to small shadow."},
+        {"subtask_id": "3.4", "what_to_do": "Roll ball slowly near wall with light.", "how_they_help": "You draw start. Child middle. Sibling end."},
+        {"subtask_id": "3.5", "what_to_do": "Pencil in clay on sunny sill.", "how_they_help": "9 AM child marks. 10 AM sibling. 11 AM you."},
+        {"subtask_id": "3.6", "what_to_do": "Cardboard shapes on sticks. Light on sheet.", "how_they_help": "Each moves puppet. Child points to direct."},
+        {"subtask_id": "3.7", "what_to_do": "Tall bottle, flat book, small ball. Each guesses longest shadow.", "how_they_help": "Write guesses. Test. Child points to winner."},
+        {"subtask_id": "3.8", "what_to_do": "Red plastic over light. Then blue.", "how_they_help": "Each puts hand in colored shadow. Child points to color card."},
+        {"subtask_id": "3.9", "what_to_do": "Draw each family member's shadow at 12 PM.", "how_they_help": "Stand still. Child draws."},
+        {"subtask_id": "3.10", "what_to_do": "Same cup on sill all day.", "how_they_help": "You 9 AM. Child 12 PM. Sibling 3 PM. Compare."}
       ]
     },
     {
       "main_task_id": 4,
-      "main_task_name": "Thursday: Advanced Non-Verbal Communication Systems",
+      "main_task_name": "Thursday: Kitchen Science with Family (No Words)",
       "subtasks": [
-        {"subtask_id": "4.1", "what_to_do": "Design a tactile alphabet (vibrations or taps on hand). Assign patterns to 26 letters.", "how_they_help": "Send a 10-word sentence to a friend blindfolded. Measure accuracy."},
-        {"subtask_id": "4.2", "what_to_do": "Create a flag semaphore system (two flags, 26 positions). Learn to send 5 words.", "how_they_help": "Stand far apart. Send message. Record time."},
-        {"subtask_id": "4.3", "what_to_do": "Invent a visual language using 50 icons. Write a 10-sentence story.", "how_they_help": "Teach 10 icons to a family member. They decode your story."},
-        {"subtask_id": "4.4", "what_to_do": "Build a simple communication device using two buzzers (or LEDs) and two buttons.", "how_they_help": "Send 5 messages (e.g., 1 buzz = yes, 2 = no). Friend responds."},
-        {"subtask_id": "4.5", "what_to_do": "Research the history of sign language. Write a 2-page timeline.", "how_they_help": "Include key figures (Abbé de l'Épée, Thomas Gallaudet)."},
-        {"subtask_id": "4.6", "what_to_do": "Design a tactile map of your house with raised lines and textures.", "how_they_help": "Blindfold yourself. Navigate from bedroom to kitchen using only touch."},
-        {"subtask_id": "4.7", "what_to_do": "Create a silent alarm system (light flash) for door opening. Use a switch and LED.", "how_they_help": "Install on bedroom door. Test 5 times."},
-        {"subtask_id": "4.8", "what_to_do": "Write a 1-page guide on 'How to communicate without hearing or speech'.", "how_they_help": "Include tips on lip reading, gestures, writing, and technology."},
-        {"subtask_id": "4.9", "what_to_do": "Design a visual chat app concept (paper prototype). Sketch 5 screens.", "how_they_help": "Explain how users would send images, emojis, and drawings."},
-        {"subtask_id": "4.10", "what_to_do": "Build a 'yes/no' communication box (two buttons, two LEDs). Use it to answer 20 questions.", "how_they_help": "Friend asks. You respond. Record accuracy."}
+        {"subtask_id": "4.1", "what_to_do": "2 spoons baking soda in cup. Pour ½ cup vinegar.", "how_they_help": "Family watches bubbles. All clap."},
+        {"subtask_id": "4.2", "what_to_do": "½ water, 2 spoons oil, 3 drops color. Shake.", "how_they_help": "Each points to line between oil and water."},
+        {"subtask_id": "4.3", "what_to_do": "4 bowls: flour, salt, sugar, baking soda. Add vinegar.", "how_they_help": "Family points to fizzes. Child circles it."},
+        {"subtask_id": "4.4", "what_to_do": "Tall glass: honey, dish soap, water, oil slowly.", "how_they_help": "Each points to one layer. Child points to numbers for order."},
+        {"subtask_id": "4.5", "what_to_do": "3 spoons salt in warm water. Hang string.", "how_they_help": "Each morning family looks. Child points to crystals."},
+        {"subtask_id": "4.6", "what_to_do": "Freeze toy in ice. Hot water vs cold water.", "how_they_help": "Each points to which melts first. Child writes answer."},
+        {"subtask_id": "4.7", "what_to_do": "Write with lemon juice. Dry. Near bulb, word appears.", "how_they_help": "Family reads word (signs or writes)."},
+        {"subtask_id": "4.8", "what_to_do": "Bottle: baking soda, vinegar, 2 drops soap.", "how_they_help": "Family watches foam climb. Child claps."},
+        {"subtask_id": "4.9", "what_to_do": "Draw all 4 experiments on one big paper.", "how_they_help": "Each points to favorite. Child puts star on it."},
+        {"subtask_id": "4.10", "what_to_do": "Blindfold child. Family puts sugar, salt, lemon on tongue.", "how_they_help": "Child draws happy or sad face. Family laughs."}
       ]
     },
     {
       "main_task_id": 5,
-      "main_task_name": "Friday: Advanced Visual Storytelling & Graphic Novel",
+      "main_task_name": "Friday: Family Story with No Words (No Hearing, No Speech)",
       "subtasks": [
-        {"subtask_id": "5.1", "what_to_do": "Write a 20-page graphic novel script (no words, only panel descriptions).", "how_they_help": "Include 3 characters, conflict, climax, resolution."},
-        {"subtask_id": "5.2", "what_to_do": "Create a storyboard for 10 key scenes. Include camera angles and transitions.", "how_they_help": "Use thumbnails (small sketches). Number panels."},
-        {"subtask_id": "5.3", "what_to_do": "Draw 5 finished pages (pencils, then ink). Use varied panel layouts.", "how_they_help": "Include close-ups, wide shots, and silhouettes."},
-        {"subtask_id": "5.4", "what_to_do": "Add shading and textures using cross-hatching or stippling.", "how_they_help": "Use only black pen. No color."},
-        {"subtask_id": "5.5", "what_to_do": "Create a cover page with title (visual only) and author name.", "how_they_help": "Make it eye-catching. Use bold contrast."},
-        {"subtask_id": "5.6", "what_to_do": "Write a 1-page artist's statement: explain your visual choices.", "how_they_help": "Discuss panel flow, character design, and emotional impact."},
-        {"subtask_id": "5.7", "what_to_do": "Photocopy or scan your 5 pages. Share with 3 friends for feedback.", "how_they_help": "Ask specific questions: 'Was the action clear?' 'Which panel is strongest?'"},
-        {"subtask_id": "5.8", "what_to_do": "Revise 2 pages based on feedback. Compare before and after.", "how_they_help": "Write a short reflection on what you changed and why."},
-        {"subtask_id": "5.9", "what_to_do": "Research a famous wordless graphic novel (e.g., 'The Arrival' by Shaun Tan). Write a review.", "how_they_help": "Focus on how the artist conveys emotion without text."},
-        {"subtask_id": "5.10", "what_to_do": "Bind your 5 pages into a mini-comic (folded paper, stapled). Display.", "how_they_help": "Give a copy to your school library or family member."}
+        {"subtask_id": "5.1", "what_to_do": "Motion to draw a happy time with family.", "how_they_help": "Give crayons. Do not guide."},
+        {"subtask_id": "5.2", "what_to_do": "Draw 5 mixed birthday pictures. Put in order.", "how_they_help": "Family watches. Nod when correct."},
+        {"subtask_id": "5.3", "what_to_do": "Act 'no running inside' (walk slow, point to floor).", "how_they_help": "Family guesses. Clap when correct."},
+        {"subtask_id": "5.4", "what_to_do": "You act: 'Baby cried. Mom hugged. Baby smiled.'", "how_they_help": "Do twice. Child draws three parts."},
+        {"subtask_id": "5.5", "what_to_do": "Act simple joke (slip on banana, shrug).", "how_they_help": "Family laughs. Child bows."},
+        {"subtask_id": "5.6", "what_to_do": "Draw family rules: finger on lips, point to self then sibling.", "how_they_help": "Hang poster. Child points when rule broken."},
+        {"subtask_id": "5.7", "what_to_do": "Act Grandma (slow walk, glasses, knitting).", "how_they_help": "Family guesses. If stuck, show clue drawing of old person."},
+        {"subtask_id": "5.8", "what_to_do": "Draw on strips: 'Thank you Mom', 'Thank you Dad'. Glue chain.", "how_they_help": "You write words if needed. Child draws pictures."},
+        {"subtask_id": "5.9", "what_to_do": "Bring Dad's hat. Show how used (put on head).", "how_they_help": "Family watches. Child points to who uses it."},
+        {"subtask_id": "5.10", "what_to_do": "Family acts silent scene (waking, breakfast). Child directs.", "how_they_help": "Hold paper with scene numbers. Child points to each person."}
       ]
     },
     {
       "main_task_id": 6,
-      "main_task_name": "Saturday: Advanced 3D Geometry & Kinematics (No Sound/Speech)",
+      "main_task_name": "Saturday: Mirror Copy Game (Silent Family)",
       "subtasks": [
-        {"subtask_id": "6.1", "what_to_do": "Build a 3D model of a DNA double helix using wire or coat hangers.", "how_they_help": "Measure pitch (height per full turn). Calculate helix angle."},
-        {"subtask_id": "6.2", "what_to_do": "Construct a working 4-bar linkage (cardboard, paper fasteners). Simulate a windshield wiper.", "how_they_help": "Measure range of motion. Graph input vs output angle."},
-        {"subtask_id": "6.3", "what_to_do": "Create a 3D projection of a rotating cube using a string and cardboard.", "how_they_help": "Animate by rotating slowly. Photograph 8 positions."},
-        {"subtask_id": "6.4", "what_to_do": "Build a pantograph (copying device) from cardboard. Enlarge a small drawing 2x.", "how_they_help": "Measure scaling error. Adjust pivot points."},
-        {"subtask_id": "6.5", "what_to_do": "Construct a 3D model of a parabolic reflector (cardboard, foil). Focus light on a point.", "how_they_help": "Measure temperature increase at focus (if thermometer available)."},
-        {"subtask_id": "6.6", "what_to_do": "Design a collapsible structure (scissor lift) using cardboard strips. Lift a small weight.", "how_they_help": "Measure lift height vs force applied. Graph."},
-        {"subtask_id": "6.7", "what_to_do": "Build a 3D model of a hyperbolic paraboloid using string art (nails and thread).", "how_they_help": "Photograph from 4 angles. Write about negative Gaussian curvature."},
-        {"subtask_id": "6.8", "what_to_do": "Create a 3D printed (or paper) model of a Klein bottle (non-orientable surface).", "how_they_help": "Explain why it has no inside/outside. Draw cross-section."},
-        {"subtask_id": "6.9", "what_to_do": "Build a mechanical clock escapement using LEGO or cardboard.", "how_they_help": "Make a pendulum swing. Count ticks per minute."},
-        {"subtask_id": "6.10", "what_to_do": "Write a 2-page essay on 'The geometry of origami in space exploration'.", "how_they_help": "Include James Webb telescope and solar panels. Cite sources."}
+        {"subtask_id": "6.1", "what_to_do": "Fold paper in half. Paint one side. You press.", "how_they_help": "Open together. Both point to mirror image."},
+        {"subtask_id": "6.2", "what_to_do": "Child builds left half tower. Sibling mirrors right.", "how_they_help": "You check. Point to mismatch. Sibling fixes."},
+        {"subtask_id": "6.3", "what_to_do": "Child draws left half face. You draw right half.", "how_they_help": "Compare. Child thumbs up/down."},
+        {"subtask_id": "6.4", "what_to_do": "Write name backward. Hold to mirror. Family reads correct.", "how_they_help": "Each signs child's name."},
+        {"subtask_id": "6.5", "what_to_do": "Each folds paper twice, cuts shapes. Unfold.", "how_they_help": "Compare snowflakes. Child points to matching sides."},
+        {"subtask_id": "6.6", "what_to_do": "Line on tray. Child 3 pebbles left. You mirror right.", "how_they_help": "Child checks. Thumbs up or fixes."},
+        {"subtask_id": "6.7", "what_to_do": "Stand facing. Raise right hand. Child raises left. Swap.", "how_they_help": "Laugh when wrong. Try again."},
+        {"subtask_id": "6.8", "what_to_do": "Each finds one symmetrical object. Child collects.", "how_they_help": "Walk together. Child points. You nod."},
+        {"subtask_id": "6.9", "what_to_do": "Fold paper. Draw half monster on fold. Open.", "how_they_help": "Each suggests name (writes). Child picks best."},
+        {"subtask_id": "6.10", "what_to_do": "Two mirrors/lids facing 90°. Small toy between.", "how_they_help": "Each counts visible toys. Child writes number."}
       ]
     },
     {
       "main_task_id": 7,
-      "main_task_name": "Sunday: Advanced Wave Physics & Tactile Acoustics",
+      "main_task_name": "Sunday: Feel the Beat – Family Vibration",
       "subtasks": [
-        {"subtask_id": "7.1", "what_to_do": "Build a Rubens tube (speaker, pipe, gas? Use safe alternative: balloon and laser).", "how_they_help": "Alternative: stretch balloon over speaker. Place mirror on top. Shine laser. Observe patterns."},
-        {"subtask_id": "7.2", "what_to_do": "Create a standing wave in a rope. Measure wavelength and frequency.", "how_they_help": "Calculate wave speed. Vary tension by adding weights."},
-        {"subtask_id": "7.3", "what_to_do": "Build a resonance tube (PVC pipe or cardboard tube). Find resonant frequencies by sliding a piston.", "how_they_help": "Measure length for first 3 harmonics. Calculate speed of sound."},
-        {"subtask_id": "7.4", "what_to_do": "Design a tactile stethoscope (funnel, tube, balloon). Listen to heartbeat by touch.", "how_they_help": "Feel vibration. Count beats per minute. Compare to manual pulse."},
-        {"subtask_id": "7.5", "what_to_do": "Build a cymatics device (speaker, plastic sheet, water or sand). Observe patterns.", "how_they_help": "Photograph patterns at 3 frequencies. Explain."},
-        {"subtask_id": "7.6", "what_to_do": "Create a wave interference pattern in a water tank (two dippers).", "how_they_help": "Photograph constructive and destructive interference. Measure wavelength."},
-        {"subtask_id": "7.7", "what_to_do": "Build a simple seismometer (weight on spring, pen on paper). Detect footsteps.", "how_they_help": "Graph amplitude vs distance from source."},
-        {"subtask_id": "7.8", "what_to_do": "Research how deaf-blind people experience music (e.g., Evelyn Glennie). Write 1 page.", "how_they_help": "Include tactile methods (balloons, wooden floors, body vibration)."},
-        {"subtask_id": "7.9", "what_to_do": "Design a tactile musical instrument (e.g., vibrating strings on a box with different textures).", "how_they_help": "Build prototype. Friend 'plays' by touch. Record feedback."},
-        {"subtask_id": "7.10", "what_to_do": "Write a 2-page research paper on 'The physics of cochlear implants'.", "how_they_help": "Explain how sound is converted to electrical signals. Include diagrams."}
+        {"subtask_id": "7.1", "what_to_do": "Metal pot on table. Each puts hand on table.", "how_they_help": "Take turns. Child points to strongest shake."},
+        {"subtask_id": "7.2", "what_to_do": "Plastic wrap over bowl. Rice on top. Tap from below.", "how_they_help": "Child watches whose tap makes rice jump highest."},
+        {"subtask_id": "7.3", "what_to_do": "Rubber bands over shoebox. Each plucks.", "how_they_help": "Child points to whose finger sees most shake."},
+        {"subtask_id": "7.4", "what_to_do": "Two cups with string. Two pull tight. Third plucks.", "how_they_help": "Child feels cup. Family rotates roles."},
+        {"subtask_id": "7.5", "what_to_do": "You tap: tap,tap,pause,tap. Child copies. Child leads.", "how_they_help": "Family takes turns leading. All watch hands."},
+        {"subtask_id": "7.6", "what_to_do": "3 glasses different water. Each taps.", "how_they_help": "Child points to biggest ripple."},
+        {"subtask_id": "7.7", "what_to_do": "Balloon. Hold to cheek humming. Then child's cheek.", "how_they_help": "Child points to who smiled first."},
+        {"subtask_id": "7.8", "what_to_do": "Each picks item (spoon, pan, bowl). Taps and feels.", "how_they_help": "Child draws. Family looks together."},
+        {"subtask_id": "7.9", "what_to_do": "Metal spoon and plastic spoon. Each taps both.", "how_they_help": "Family points to longer shake. Child writes winner."},
+        {"subtask_id": "7.10", "what_to_do": "Large pot on floor. Family stands barefoot circle.", "how_they_help": "Each invents dance move for strong beat. Child copies all."}
       ]
     }
   ]
-} 
+}
